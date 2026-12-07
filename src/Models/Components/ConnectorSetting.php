@@ -28,6 +28,7 @@ class ConnectorSetting
     public ?string $label = null;
 
     /**
+     * The type of the setting. `copy` displays a server-derived value with a copy affordance and `info` displays guidance only. Neither accepts input.
      *
      * @var ?\Apideck\Unify\Models\Components\ConnectorSettingType $type
      */

@@ -159,4 +159,13 @@ enum WebhookEventType: string
     case AccountingRefundCreated = 'accounting.refund.created';
     case AccountingRefundUpdated = 'accounting.refund.updated';
     case AccountingRefundDeleted = 'accounting.refund.deleted';
+    case AccountingJournalEntryCreated = 'accounting.journal_entry.created';
+    case AccountingJournalEntryUpdated = 'accounting.journal_entry.updated';
+    case AccountingJournalEntryDeleted = 'accounting.journal_entry.deleted';
+    case AccountingEmployeeCreated = 'accounting.employee.created';
+    case AccountingEmployeeUpdated = 'accounting.employee.updated';
+    case AccountingEmployeeDeleted = 'accounting.employee.deleted';
+    case AccountingSalesOrderCreated = 'accounting.sales_order.created';
+    case AccountingSalesOrderUpdated = 'accounting.sales_order.updated';
+    case AccountingSalesOrderDeleted = 'accounting.sales_order.deleted';
 }
