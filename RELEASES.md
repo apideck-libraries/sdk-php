@@ -1329,3 +1329,13 @@ Based on:
 - [php v0.49.0] .
 ### Releases
 - [Composer v0.49.0] https://packagist.org/packages/apideck-libraries/sdk-php#v0.49.0 - .
+
+## 2026-12-07 15:15:03
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.813.4 (2.969.7) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [php v0.50.0] .
+### Releases
+- [Composer v0.50.0] https://packagist.org/packages/apideck-libraries/sdk-php#v0.50.0 - .

@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 0e1578f5-5df8-4086-96d6-369ac62fc49d
 management:
-  docChecksum: 87f99893b255fb5ae9125373ea2a612e
-  docVersion: 10.97.1
-  speakeasyVersion: 1.813.0
-  generationVersion: 2.969.4
-  releaseVersion: 0.49.0
-  configChecksum: 23d3db094428c9b45760729b0c00ff66
+  docChecksum: 26ee908b7fd36116eab28c17e95d5a20
+  docVersion: 10.104.0
+  speakeasyVersion: 1.813.4
+  generationVersion: 2.969.7
+  releaseVersion: 0.50.0
+  configChecksum: ce9c6546db56ff6ef306baefca95cca5
   repoURL: https://github.com/apideck-libraries/sdk-php.git
   installationURL: https://github.com/apideck-libraries/sdk-php.git
   published: true
 persistentEdits:
-  generation_id: 1ee53573-57cb-46a0-94ef-884c39a066be
-  pristine_commit_hash: f956d3611dfc20a9cced8c914ea7d4141b7033cb
-  pristine_tree_hash: 2eeb0ce19227add87095e937989192227c2ad974
+  generation_id: 7ccf8812-cbe0-4d7b-bf0b-f3f46c6ce6a9
+  pristine_commit_hash: 460afaa18118905b0cac752021a04ab65c8e398c
+  pristine_tree_hash: ccdb7b1f18fbeec3f7831847da407ecde3dd3324
 features:
   php:
     additionalProperties: 0.1.1
@@ -973,12 +973,12 @@ trackedFiles:
     pristine_git_object: 91b8297dc83cb63a38137bc3c7e25046a629e5f8
   docs/Models/Components/ConnectorSetting.md:
     id: 80d4ccc340db
-    last_write_checksum: sha1:0ce0ad1496e49a6da284726f082ce260e485255a
-    pristine_git_object: 7579ecb5b4f5e01a86ff9399c89d85ff25017065
+    last_write_checksum: sha1:db293b5ade0efcbe5a290e3e13ab8d2d99752801
+    pristine_git_object: 5924b9e57f8753d906aaa6679fd2b6ecfe6ccbed
   docs/Models/Components/ConnectorSettingType.md:
     id: a41858409d8c
-    last_write_checksum: sha1:4e17ce356b73918e5398285b0833671814a98cb8
-    pristine_git_object: f16ef2c76363f9075632a88676c3426ea04bcbbd
+    last_write_checksum: sha1:57d2b81734b77c8ce7c1213cf7ef49289e383943
+    pristine_git_object: eb968b8b531e922aebd9ee525b4bb8028fd5d686
   docs/Models/Components/ConnectorStatus.md:
     id: ba342ffefd75
     last_write_checksum: sha1:8e955948878a695483db92f715426f3eb17b83ec
@@ -3321,12 +3321,16 @@ trackedFiles:
     pristine_git_object: 062f339a606cda95fefc8f687905edec5e070ff2
   docs/Models/Components/LedgerAccountsFilter.md:
     id: 63d99e555bfb
-    last_write_checksum: sha1:6bbefca4cf80323a5ad6d4921c974334f776d035
-    pristine_git_object: 1e7d38c2f0b06b74d261ba519bf9bb37266ace82
+    last_write_checksum: sha1:eef24e604628cc69436278503564ab22db9ebcde
+    pristine_git_object: 40f276b76198ce0da96c08d0b787b82dd1462f17
   docs/Models/Components/LedgerAccountsFilterStatus.md:
     id: e57e9f6e4963
     last_write_checksum: sha1:ec94b71dc779238ac99b7278ffb67db65fc19035
     pristine_git_object: fd4021625cf750400370fcfc8b7a8e2d645d0e5a
+  docs/Models/Components/LedgerAccountsFilterType.md:
+    id: 9ca2cc96f768
+    last_write_checksum: sha1:8d2fc82555d7dfc9db24907c248a81eb63a273d4
+    pristine_git_object: c6c21512a1003963d9813dab0af666912d9d498a
   docs/Models/Components/LedgerAccountsSort.md:
     id: 0ede501bc33e
     last_write_checksum: sha1:77ec6523cd91453a54e17e92089859cdb98703bd
@@ -4773,8 +4777,8 @@ trackedFiles:
     pristine_git_object: 0b7c1484210eb1a1e5413c67143bc1f0e4dd6202
   docs/Models/Components/WebhookEventType.md:
     id: 234a36136da0
-    last_write_checksum: sha1:3945d37a068b82122683416abf340b103a591437
-    pristine_git_object: e7d22ae462e9fa8e5cba63a2d921977b27bc84db
+    last_write_checksum: sha1:f5af1d6cafa877715f1d24d30a4723f7d2c78834
+    pristine_git_object: 3dffe24ddbc97dc9518f6c1f1b4e1ac9b59d65ed
   docs/Models/Components/WebhookSubscription.md:
     id: f2c87de13dad
     last_write_checksum: sha1:6597f4643a7e3821b6f7e9a5ffc0dab713589913
@@ -9757,12 +9761,12 @@ trackedFiles:
     pristine_git_object: 84f034b37dd416c60d858b8944cbf655c0760ee3
   src/Models/Components/ConnectorSetting.php:
     id: d5712b2c2d3d
-    last_write_checksum: sha1:48911d24e98ec3c51c4ea739174ce9206ca3293f
-    pristine_git_object: 5ac51b058ec2442f364aa61ed24e4879414ee048
+    last_write_checksum: sha1:7ec8558fee05c954c5115aef37c6921f53ac3ce9
+    pristine_git_object: fd28f17b9fa6a8420bc8aa9bd6fa71daebc5b684
   src/Models/Components/ConnectorSettingType.php:
     id: 00b7c1759dc4
-    last_write_checksum: sha1:08eb29011653028e149d7da2b1b5db51506319f3
-    pristine_git_object: 8a0fc0ea4b73feb54f38f69360d89aa5dc19ccb1
+    last_write_checksum: sha1:0f39da913e95bd7b246b43f7d3044e6c2f29b69c
+    pristine_git_object: 5ca105f1b48e5682bac8f60e95f14163e7b40a33
   src/Models/Components/ConnectorStatus.php:
     id: 5358a2240a23
     last_write_checksum: sha1:d95e3697d5a29f489662e2a4d60396ff3d068154
@@ -12069,12 +12073,16 @@ trackedFiles:
     pristine_git_object: 5941e4f544072fa04a9337f40a97a6257290fe3d
   src/Models/Components/LedgerAccountsFilter.php:
     id: 36159f03d8bf
-    last_write_checksum: sha1:2460492abdd6e2f1449f7c713f72fa8888e3902c
-    pristine_git_object: 25289e90414836a650e8c91a5c177f3a257f9db4
+    last_write_checksum: sha1:653697d3be0bba35fb546113b117eedbb0aeea5c
+    pristine_git_object: 3d97fa11e1cd471fa2a54f5125c84207650eaa6e
   src/Models/Components/LedgerAccountsFilterStatus.php:
     id: 81029d96ceed
     last_write_checksum: sha1:882e8a0970a2dd5b6bf27036cdac0a6e4075c1a6
     pristine_git_object: 38d63257726be2dae3b7ce8d9c46662eed1495e9
+  src/Models/Components/LedgerAccountsFilterType.php:
+    id: 853d773def42
+    last_write_checksum: sha1:31ea8e923b7c6967477a81f3c7ca78e2d012b9bb
+    pristine_git_object: 86e8612d8687dbfd4868c5b24c1fbfdd7ca0500e
   src/Models/Components/LedgerAccountsSort.php:
     id: 44e4b243471b
     last_write_checksum: sha1:f42431d42b75bca7635580d0586aff009c14d057
@@ -13509,8 +13517,8 @@ trackedFiles:
     pristine_git_object: 2a6e8b749dda537dcbb4bb99f7ecf7886a65882b
   src/Models/Components/WebhookEventType.php:
     id: aa6707ce7d20
-    last_write_checksum: sha1:66c633d0641ad02e042a6ee004101999c89d44d3
-    pristine_git_object: 2236c3d4db63564f1f39bececb1c5ceba07e0135
+    last_write_checksum: sha1:60f0bb5dc69602e9ccf3076df8dcfd15b93a5484
+    pristine_git_object: 3021fe54b375923519589267f979b4cbce084585
   src/Models/Components/WebhookSubscription.php:
     id: 0842240c30d4
     last_write_checksum: sha1:3ba085278eacacd9c83388a50d9ecb64627862af
@@ -16817,8 +16825,8 @@ trackedFiles:
     pristine_git_object: 8ef8e3e4d3a0bbff2d3fb75ca918bc3565670217
   src/SDKConfiguration.php:
     id: 9d60ab0bec0b
-    last_write_checksum: sha1:9e8887a42b1e4a16b0b3792031baf0666490ca15
-    pristine_git_object: 770ec835f4fcd0570224b368de157c7ce8c8511c
+    last_write_checksum: sha1:9cd430e14875c9ab08117b8dc8e5e3e6941e6b55
+    pristine_git_object: 4944e31519a2de9fd80caf8d8a23830b0671adf4
   src/SalesOrders.php:
     id: a67e3e60cdb7
     last_write_checksum: sha1:746d92ce4041a1411f678be9f777568a8c9724c8
@@ -35487,6 +35495,7 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: "## Php SDK Changes:\n* `apideck->connector->connectors->list()`:  `response.data[]->settings[]->type` **Changed** (Breaking ⚠️)\n* `apideck->connector->connectors->get()`:  `response.data->settings[]->type` **Changed** (Breaking ⚠️)\n* `apideck->webhook->webhooks->list()`:  `response.data[]->events[]` **Changed** (Breaking ⚠️)\n* `apideck->webhook->webhooks->create()`: \n  *  `request.createWebhookRequest->events[]` **Changed**\n  *  `response.data->events[]` **Changed** (Breaking ⚠️)\n* `apideck->webhook->webhooks->get()`:  `response.data->events[]` **Changed** (Breaking ⚠️)\n* `apideck->webhook->webhooks->update()`: \n  *  `request.updateWebhookRequest->events[]` **Changed**\n  *  `response.data->events[]` **Changed** (Breaking ⚠️)\n* `apideck->webhook->webhooks->delete()`:  `response.data->events[]` **Changed** (Breaking ⚠️)\n* `apideck->accounting->ledgerAccounts->list()`: \n  *  `request->filter` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - USAGE.md

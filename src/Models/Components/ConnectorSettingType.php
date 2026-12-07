@@ -9,6 +9,7 @@ declare(strict_types=1);
 namespace Apideck\Unify\Models\Components;
 
 
+/** The type of the setting. `copy` displays a server-derived value with a copy affordance and `info` displays guidance only. Neither accepts input. */
 enum ConnectorSettingType: string
 {
     case Text = 'text';
@@ -25,4 +26,6 @@ enum ConnectorSettingType: string
     case Time = 'time';
     case Number = 'number';
     case Password = 'password';
+    case Copy = 'copy';
+    case Info = 'info';
 }
