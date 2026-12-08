@@ -1229,6 +1229,14 @@ $sdk = Unify\Apideck::builder()
     ->build();
 ```
 
+File upload operations use a separate server. In the US region, the upload server is `https://upload-us.apideck.com`. To upload files in the US region, set the `serverURL` argument:
+```php
+$response = $sdk->accounting->attachments->upload(
+    request: $request,
+    serverURL: 'https://upload-us.apideck.com'
+);
+```
+
 <!-- Placeholder for Future Speakeasy SDK Sections -->
 
 # Development
