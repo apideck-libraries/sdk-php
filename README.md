@@ -1215,6 +1215,20 @@ if ($response->createAttachmentResponse !== null) {
 ```
 <!-- End Server Selection [server] -->
 
+### Use the US region
+
+Apideck Unify is also available in the US region at `https://unify-us.apideck.com`. To send requests to the US region, set `setServerURL()` to this URL when you initialize the SDK client:
+```php
+$sdk = Unify\Apideck::builder()
+    ->setServerURL('https://unify-us.apideck.com')
+    ->setConsumerId('test-consumer')
+    ->setAppId('dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX')
+    ->setSecurity(
+        '<YOUR_BEARER_TOKEN_HERE>'
+    )
+    ->build();
+```
+
 <!-- Placeholder for Future Speakeasy SDK Sections -->
 
 # Development
