@@ -1215,6 +1215,28 @@ if ($response->createAttachmentResponse !== null) {
 ```
 <!-- End Server Selection [server] -->
 
+### Use the US region
+
+Apideck Unify is also available in the US region at `https://unify-us.apideck.com`. To send requests to the US region, set `setServerURL()` to this URL when you initialize the SDK client:
+```php
+$sdk = Unify\Apideck::builder()
+    ->setServerURL('https://unify-us.apideck.com')
+    ->setConsumerId('test-consumer')
+    ->setAppId('dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX')
+    ->setSecurity(
+        '<YOUR_BEARER_TOKEN_HERE>'
+    )
+    ->build();
+```
+
+File upload operations use a separate server. In the US region, the upload server is `https://upload-us.apideck.com`. To upload files in the US region, set the `serverURL` argument:
+```php
+$response = $sdk->accounting->attachments->upload(
+    request: $request,
+    serverURL: 'https://upload-us.apideck.com'
+);
+```
+
 <!-- Placeholder for Future Speakeasy SDK Sections -->
 
 # Development
