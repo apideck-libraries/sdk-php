@@ -22,10 +22,11 @@ class ListT
     /**
      * The name of the List.
      *
-     * @var string $name
+     * @var ?string $name
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('name')]
-    public string $name;
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $name = null;
 
     /**
      * $customFields
@@ -196,7 +197,7 @@ class ListT
 
     /**
      * @param  string  $id
-     * @param  string  $name
+     * @param  ?string  $name
      * @param  ?array<\Apideck\Unify\Models\Components\CustomField1|\Apideck\Unify\Models\Components\CustomField2>  $customFields
      * @param  ?string  $description
      * @param  ?\Apideck\Unify\Models\Components\ListType  $type
@@ -217,7 +218,7 @@ class ListT
      * @param  ?\DateTime  $createdAt
      * @phpstan-pure
      */
-    public function __construct(string $id, string $name, ?array $customFields = null, ?string $description = null, ?ListType $type = null, ?ListVisibility $visibility = null, ?string $ownerId = null, ?array $filterCriteria = null, ?int $recordCount = null, ?string $folderId = null, ?string $objectType = null, ?bool $isDynamic = null, ?bool $isFavorite = null, ?bool $isDefault = null, ?bool $isSystem = null, ?array $tags = null, ?string $updatedBy = null, ?string $createdBy = null, ?\DateTime $updatedAt = null, ?\DateTime $createdAt = null)
+    public function __construct(string $id, ?string $name = null, ?array $customFields = null, ?string $description = null, ?ListType $type = null, ?ListVisibility $visibility = null, ?string $ownerId = null, ?array $filterCriteria = null, ?int $recordCount = null, ?string $folderId = null, ?string $objectType = null, ?bool $isDynamic = null, ?bool $isFavorite = null, ?bool $isDefault = null, ?bool $isSystem = null, ?array $tags = null, ?string $updatedBy = null, ?string $createdBy = null, ?\DateTime $updatedAt = null, ?\DateTime $createdAt = null)
     {
         $this->id = $id;
         $this->name = $name;

@@ -14,17 +14,18 @@ class BalanceSheet
     /**
      * $reports
      *
-     * @var array<\Apideck\Unify\Models\Components\Reports> $reports
+     * @var ?array<\Apideck\Unify\Models\Components\Reports> $reports
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('reports')]
-    #[\Speakeasy\Serializer\Annotation\Type('array<\Apideck\Unify\Models\Components\Reports>')]
-    public array $reports;
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Apideck\Unify\Models\Components\Reports>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $reports = null;
 
     /**
-     * @param  array<\Apideck\Unify\Models\Components\Reports>  $reports
+     * @param  ?array<\Apideck\Unify\Models\Components\Reports>  $reports
      * @phpstan-pure
      */
-    public function __construct(array $reports)
+    public function __construct(?array $reports = null)
     {
         $this->reports = $reports;
     }

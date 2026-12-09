@@ -1,0 +1,11 @@
+# AccountingTimeEntriesOneResponse
+
+
+## Fields
+
+| Field                                                                                     | Type                                                                                      | Required                                                                                  | Description                                                                               |
+| ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| `httpMeta`                                                                                | [Components\HTTPMetadata](../../Models/Components/HTTPMetadata.md)                        | :heavy_check_mark:                                                                        | N/A                                                                                       |
+| `getTimeEntryResponse`                                                                    | [?Components\GetTimeEntryResponse](../../Models/Components/GetTimeEntryResponse.md)       | :heavy_minus_sign:                                                                        | Time Entries                                                                              |
+| `unexpectedErrorResponse`                                                                 | [?Components\UnexpectedErrorResponse](../../Models/Components/UnexpectedErrorResponse.md) | :heavy_minus_sign:                                                                        | Unexpected error                                                                          |
+| `headers`                                                                                 | array<string, array<*string*>>                                                            | :heavy_check_mark:                                                                        | N/A                                                                                       |

@@ -12,15 +12,6 @@ namespace Apideck\Unify\Models\Components;
 class GeneralLedgerTransaction
 {
     /**
-     * Lines of the transaction. Each line affects one ledger account with either a debit or a credit. The signed sum of net_amount across all lines must equal zero (double-entry invariant).
-     *
-     * @var array<\Apideck\Unify\Models\Components\GeneralLedgerTransactionLineItem> $lineItems
-     */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('line_items')]
-    #[\Speakeasy\Serializer\Annotation\Type('array<\Apideck\Unify\Models\Components\GeneralLedgerTransactionLineItem>')]
-    public array $lineItems;
-
-    /**
      * A unique identifier for an object.
      *
      * @var ?string $id
@@ -30,15 +21,6 @@ class GeneralLedgerTransaction
     public ?string $id = null;
 
     /**
-     * The originating transaction type that produced this posting in the general ledger. Discriminates whether the entry came from an invoice, a bill, a payment, a manual journal, etc. This is the key field that distinguishes general-ledger-transactions from journal-entries (which only covers manually-captured entries). May be `null` when the upstream connector did not return an origin discriminator (e.g. Xero's single-record endpoint strips `SourceType` for every record; certain historical records also omit it). To recover a populated value, query the list endpoint.
-     *
-     * @var ?\Apideck\Unify\Models\Components\GeneralLedgerTransactionSourceType $sourceType
-     */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('source_type')]
-    #[\Speakeasy\Serializer\Annotation\Type('\Apideck\Unify\Models\Components\GeneralLedgerTransactionSourceType|null')]
-    public ?GeneralLedgerTransactionSourceType $sourceType;
-
-    /**
      * The date on which the transaction was posted to the general ledger. This is the accounting date — it is what determines the period the transaction belongs to and can be earlier than the creation date for backdated postings.
      *
      * @var ?\DateTime $postedAt
@@ -46,6 +28,16 @@ class GeneralLedgerTransaction
     #[\Speakeasy\Serializer\Annotation\SerializedName('posted_at')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?\DateTime $postedAt = null;
+
+    /**
+     * Lines of the transaction. Each line affects one ledger account with either a debit or a credit. The signed sum of net_amount across all lines must equal zero (double-entry invariant).
+     *
+     * @var ?array<\Apideck\Unify\Models\Components\GeneralLedgerTransactionLineItem> $lineItems
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('line_items')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Apideck\Unify\Models\Components\GeneralLedgerTransactionLineItem>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $lineItems = null;
 
     /**
      * $customFields
@@ -66,6 +58,16 @@ class GeneralLedgerTransaction
     #[\Speakeasy\Serializer\Annotation\Type('array<\Apideck\Unify\Models\Components\PassThroughBody>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?array $passThrough = null;
+
+    /**
+     * The originating transaction type that produced this posting in the general ledger. Discriminates whether the entry came from an invoice, a bill, a payment, a manual journal, etc. This is the key field that distinguishes general-ledger-transactions from journal-entries (which only covers manually-captured entries). May be `null` when the upstream connector did not return an origin discriminator (e.g. Xero's single-record endpoint strips `SourceType` for every record; certain historical records also omit it). To recover a populated value, query the list endpoint.
+     *
+     * @var ?\Apideck\Unify\Models\Components\GeneralLedgerTransactionSourceType $sourceType
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('source_type')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Apideck\Unify\Models\Components\GeneralLedgerTransactionSourceType|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?GeneralLedgerTransactionSourceType $sourceType = null;
 
     /**
      * Identifier of the originating document in the vendor system. For example, when source_type is 'invoice', this is the id of the invoice that produced this posting. Use this id together with source_type to fetch the source document via its dedicated unified resource.
@@ -169,12 +171,12 @@ class GeneralLedgerTransaction
     public ?array $customMappings = null;
 
     /**
-     * @param  array<\Apideck\Unify\Models\Components\GeneralLedgerTransactionLineItem>  $lineItems
      * @param  ?string  $id
-     * @param  ?\Apideck\Unify\Models\Components\GeneralLedgerTransactionSourceType  $sourceType
      * @param  ?\DateTime  $postedAt
+     * @param  ?array<\Apideck\Unify\Models\Components\GeneralLedgerTransactionLineItem>  $lineItems
      * @param  ?array<\Apideck\Unify\Models\Components\CustomField1|\Apideck\Unify\Models\Components\CustomField2>  $customFields
      * @param  ?array<\Apideck\Unify\Models\Components\PassThroughBody>  $passThrough
+     * @param  ?\Apideck\Unify\Models\Components\GeneralLedgerTransactionSourceType  $sourceType
      * @param  ?string  $sourceId
      * @param  ?string  $reference
      * @param  ?string  $number
@@ -188,14 +190,14 @@ class GeneralLedgerTransaction
      * @param  ?array<string, mixed>  $customMappings
      * @phpstan-pure
      */
-    public function __construct(array $lineItems, ?string $id = null, ?GeneralLedgerTransactionSourceType $sourceType = null, ?\DateTime $postedAt = null, ?array $customFields = null, ?array $passThrough = null, ?string $sourceId = null, ?string $reference = null, ?string $number = null, ?Currency $currency = null, ?float $currencyRate = null, ?string $memo = null, ?string $updatedBy = null, ?string $createdBy = null, ?\DateTime $updatedAt = null, ?\DateTime $createdAt = null, ?array $customMappings = null)
+    public function __construct(?string $id = null, ?\DateTime $postedAt = null, ?array $lineItems = null, ?array $customFields = null, ?array $passThrough = null, ?GeneralLedgerTransactionSourceType $sourceType = null, ?string $sourceId = null, ?string $reference = null, ?string $number = null, ?Currency $currency = null, ?float $currencyRate = null, ?string $memo = null, ?string $updatedBy = null, ?string $createdBy = null, ?\DateTime $updatedAt = null, ?\DateTime $createdAt = null, ?array $customMappings = null)
     {
-        $this->lineItems = $lineItems;
         $this->id = $id;
-        $this->sourceType = $sourceType;
         $this->postedAt = $postedAt;
+        $this->lineItems = $lineItems;
         $this->customFields = $customFields;
         $this->passThrough = $passThrough;
+        $this->sourceType = $sourceType;
         $this->sourceId = $sourceId;
         $this->reference = $reference;
         $this->number = $number;

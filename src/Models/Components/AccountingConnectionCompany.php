@@ -15,25 +15,27 @@ class AccountingConnectionCompany
     /**
      * Unique identifier for the company in the downstream system. Use this value in the x-apideck-company-id header to scope requests to this company.
      *
-     * @var string $id
+     * @var ?string $id
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('id')]
-    public string $id;
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $id = null;
 
     /**
      * Display name of the company
      *
-     * @var string $name
+     * @var ?string $name
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('name')]
-    public string $name;
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $name = null;
 
     /**
-     * @param  string  $id
-     * @param  string  $name
+     * @param  ?string  $id
+     * @param  ?string  $name
      * @phpstan-pure
      */
-    public function __construct(string $id, string $name)
+    public function __construct(?string $id = null, ?string $name = null)
     {
         $this->id = $id;
         $this->name = $name;
