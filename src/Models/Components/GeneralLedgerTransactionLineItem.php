@@ -21,15 +21,6 @@ class GeneralLedgerTransactionLineItem
     public ?string $id = null;
 
     /**
-     * Side of the entry. Redundant with the sign of net_amount but exposed as an explicit flag for filtering convenience.
-     *
-     * @var ?\Apideck\Unify\Models\Components\GeneralLedgerTransactionLineItemType $type
-     */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('type')]
-    #[\Speakeasy\Serializer\Annotation\Type('\Apideck\Unify\Models\Components\GeneralLedgerTransactionLineItemType|null')]
-    public ?GeneralLedgerTransactionLineItemType $type;
-
-    /**
      *
      * @var ?\Apideck\Unify\Models\Components\LinkedTaxRate $taxRate
      */
@@ -37,14 +28,6 @@ class GeneralLedgerTransactionLineItem
     #[\Speakeasy\Serializer\Annotation\Type('\Apideck\Unify\Models\Components\LinkedTaxRate|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?LinkedTaxRate $taxRate = null;
-
-    /**
-     *
-     * @var ?\Apideck\Unify\Models\Components\LinkedLedgerAccount $ledgerAccount
-     */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('ledger_account')]
-    #[\Speakeasy\Serializer\Annotation\Type('\Apideck\Unify\Models\Components\LinkedLedgerAccount|null')]
-    public ?LinkedLedgerAccount $ledgerAccount;
 
     /**
      * Free-text description of the line.
@@ -63,6 +46,16 @@ class GeneralLedgerTransactionLineItem
     #[\Speakeasy\Serializer\Annotation\SerializedName('net_amount')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?float $netAmount = null;
+
+    /**
+     * Side of the entry. Redundant with the sign of net_amount but exposed as an explicit flag for filtering convenience.
+     *
+     * @var ?\Apideck\Unify\Models\Components\GeneralLedgerTransactionLineItemType $type
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('type')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Apideck\Unify\Models\Components\GeneralLedgerTransactionLineItemType|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?GeneralLedgerTransactionLineItemType $type = null;
 
     /**
      * Tax embedded in the line. In GL views this is typically 0 or null because tax has its own dedicated line against a tax payable/receivable account. Exposed for completeness and for tax-inclusive setups.
@@ -84,6 +77,15 @@ class GeneralLedgerTransactionLineItem
     public ?array $trackingCategories = null;
 
     /**
+     *
+     * @var ?\Apideck\Unify\Models\Components\LinkedLedgerAccount $ledgerAccount
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('ledger_account')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Apideck\Unify\Models\Components\LinkedLedgerAccount|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?LinkedLedgerAccount $ledgerAccount = null;
+
+    /**
      * Line number of the resource
      *
      * @var ?int $lineNumber
@@ -94,26 +96,26 @@ class GeneralLedgerTransactionLineItem
 
     /**
      * @param  ?string  $id
-     * @param  ?\Apideck\Unify\Models\Components\GeneralLedgerTransactionLineItemType  $type
      * @param  ?\Apideck\Unify\Models\Components\LinkedTaxRate  $taxRate
-     * @param  ?\Apideck\Unify\Models\Components\LinkedLedgerAccount  $ledgerAccount
      * @param  ?string  $description
      * @param  ?float  $netAmount
+     * @param  ?\Apideck\Unify\Models\Components\GeneralLedgerTransactionLineItemType  $type
      * @param  ?float  $taxAmount
      * @param  ?array<?\Apideck\Unify\Models\Components\LinkedTrackingCategory>  $trackingCategories
+     * @param  ?\Apideck\Unify\Models\Components\LinkedLedgerAccount  $ledgerAccount
      * @param  ?int  $lineNumber
      * @phpstan-pure
      */
-    public function __construct(?string $id = null, ?GeneralLedgerTransactionLineItemType $type = null, ?LinkedTaxRate $taxRate = null, ?LinkedLedgerAccount $ledgerAccount = null, ?string $description = null, ?float $netAmount = null, ?float $taxAmount = null, ?array $trackingCategories = null, ?int $lineNumber = null)
+    public function __construct(?string $id = null, ?LinkedTaxRate $taxRate = null, ?string $description = null, ?float $netAmount = null, ?GeneralLedgerTransactionLineItemType $type = null, ?float $taxAmount = null, ?array $trackingCategories = null, ?LinkedLedgerAccount $ledgerAccount = null, ?int $lineNumber = null)
     {
         $this->id = $id;
-        $this->type = $type;
         $this->taxRate = $taxRate;
-        $this->ledgerAccount = $ledgerAccount;
         $this->description = $description;
         $this->netAmount = $netAmount;
+        $this->type = $type;
         $this->taxAmount = $taxAmount;
         $this->trackingCategories = $trackingCategories;
+        $this->ledgerAccount = $ledgerAccount;
         $this->lineNumber = $lineNumber;
     }
 }

@@ -20,14 +20,6 @@ class UnifiedFile
     public string $id;
 
     /**
-     * The name of the file
-     *
-     * @var ?string $name
-     */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('name')]
-    public ?string $name;
-
-    /**
      * The type of resource. Could be file, folder or url
      *
      * @var ?\Apideck\Unify\Models\Components\FileType $type
@@ -100,6 +92,15 @@ class UnifiedFile
     #[\Speakeasy\Serializer\Annotation\SerializedName('downstream_id')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $downstreamId = null;
+
+    /**
+     * The name of the file
+     *
+     * @var ?string $name
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('name')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $name = null;
 
     /**
      * Optional description of the file
@@ -195,7 +196,6 @@ class UnifiedFile
 
     /**
      * @param  string  $id
-     * @param  ?string  $name
      * @param  ?\Apideck\Unify\Models\Components\FileType  $type
      * @param  ?bool  $downloadable
      * @param  ?\Apideck\Unify\Models\Components\Owner  $owner
@@ -204,6 +204,7 @@ class UnifiedFile
      * @param  ?\Apideck\Unify\Models\Components\Permissions  $permissions
      * @param  ?bool  $exportable
      * @param  ?string  $downstreamId
+     * @param  ?string  $name
      * @param  ?string  $description
      * @param  ?string  $path
      * @param  ?string  $mimeType
@@ -216,10 +217,9 @@ class UnifiedFile
      * @param  ?\DateTime  $createdAt
      * @phpstan-pure
      */
-    public function __construct(string $id, ?string $name = null, ?FileType $type = null, ?bool $downloadable = null, ?Owner $owner = null, ?array $parentFolders = null, ?bool $parentFoldersComplete = null, ?Permissions $permissions = null, ?bool $exportable = null, ?string $downstreamId = null, ?string $description = null, ?string $path = null, ?string $mimeType = null, ?int $size = null, ?array $exportFormats = null, ?array $customMappings = null, ?string $updatedBy = null, ?string $createdBy = null, ?\DateTime $updatedAt = null, ?\DateTime $createdAt = null)
+    public function __construct(string $id, ?FileType $type = null, ?bool $downloadable = null, ?Owner $owner = null, ?array $parentFolders = null, ?bool $parentFoldersComplete = null, ?Permissions $permissions = null, ?bool $exportable = null, ?string $downstreamId = null, ?string $name = null, ?string $description = null, ?string $path = null, ?string $mimeType = null, ?int $size = null, ?array $exportFormats = null, ?array $customMappings = null, ?string $updatedBy = null, ?string $createdBy = null, ?\DateTime $updatedAt = null, ?\DateTime $createdAt = null)
     {
         $this->id = $id;
-        $this->name = $name;
         $this->type = $type;
         $this->downloadable = $downloadable;
         $this->owner = $owner;
@@ -228,6 +228,7 @@ class UnifiedFile
         $this->permissions = $permissions;
         $this->exportable = $exportable;
         $this->downstreamId = $downstreamId;
+        $this->name = $name;
         $this->description = $description;
         $this->path = $path;
         $this->mimeType = $mimeType;

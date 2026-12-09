@@ -465,6 +465,14 @@ foreach ($responses as $response) {
 * [update](docs/sdks/taxrates/README.md#update) - Update Tax Rate
 * [delete](docs/sdks/taxrates/README.md#delete) - Delete Tax Rate
 
+### [Accounting.TimeEntries](docs/sdks/timeentries/README.md)
+
+* [list](docs/sdks/timeentries/README.md#list) - List Time Entries
+* [create](docs/sdks/timeentries/README.md#create) - Create Time Entry
+* [get](docs/sdks/timeentries/README.md#get) - Get Time Entry
+* [update](docs/sdks/timeentries/README.md#update) - Update Time Entry
+* [delete](docs/sdks/timeentries/README.md#delete) - Delete Time Entry
+
 ### [Accounting.TrackingCategories](docs/sdks/trackingcategories/README.md)
 
 * [list](docs/sdks/trackingcategories/README.md#list) - List Tracking Categories

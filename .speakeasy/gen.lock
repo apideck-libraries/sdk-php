@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 0e1578f5-5df8-4086-96d6-369ac62fc49d
 management:
-  docChecksum: 26ee908b7fd36116eab28c17e95d5a20
-  docVersion: 10.104.0
+  docChecksum: c33b9835a9825d64fa6c67ae88c698de
+  docVersion: 10.105.0
   speakeasyVersion: 1.813.4
   generationVersion: 2.969.7
-  releaseVersion: 0.50.0
-  configChecksum: ce9c6546db56ff6ef306baefca95cca5
+  releaseVersion: 0.51.0
+  configChecksum: 04a7d5624295c731a56ff8cf48ca9401
   repoURL: https://github.com/apideck-libraries/sdk-php.git
   installationURL: https://github.com/apideck-libraries/sdk-php.git
   published: true
 persistentEdits:
-  generation_id: 7ccf8812-cbe0-4d7b-bf0b-f3f46c6ce6a9
-  pristine_commit_hash: 460afaa18118905b0cac752021a04ab65c8e398c
-  pristine_tree_hash: ccdb7b1f18fbeec3f7831847da407ecde3dd3324
+  generation_id: 2ce9f8a7-4ad9-4f82-8d27-247e0424e2cb
+  pristine_commit_hash: c8a2bd1e6396944801aa543694463514b2eee98d
+  pristine_tree_hash: 7e7e9588a8066e633f1ead3d5a45b65e6c300adf
 features:
   php:
     additionalProperties: 0.1.1
@@ -77,8 +77,8 @@ trackedFiles:
     pristine_git_object: 0fe4cf99319afb55d59ddceb2177179ff09f5a42
   docs/Models/Components/AccountingConnectionCompany.md:
     id: c781e50b5ab1
-    last_write_checksum: sha1:c4f54131ce3d5e5b9d8fdbda93381d0bac3c4c9c
-    pristine_git_object: 1a6cf4441b7afc09de90538064ca91b56b09bb3a
+    last_write_checksum: sha1:cd88143fc67b39008e9b572c3248e26b90589e03
+    pristine_git_object: d8cf0a9cdf6d078c413c89fccb55afb6e4a42065
   docs/Models/Components/AccountingDepartment.md:
     id: 5c38bd190230
     last_write_checksum: sha1:81f9a625238bf33e9711ee0a591eb85840cd7d02
@@ -341,8 +341,8 @@ trackedFiles:
     pristine_git_object: d84536c8a6fa8ed85e74be1379f894c90553a5ad
   docs/Models/Components/BalanceSheet.md:
     id: 3dadd37b9c48
-    last_write_checksum: sha1:454e7ff7d971fb08ba1308e4569e30ff42f0db40
-    pristine_git_object: 562fda975306694aec50f9701a64ef4f6a5fdd2d
+    last_write_checksum: sha1:79578dff0abe5a51b297888990cdb32c7d78d5c6
+    pristine_git_object: 16f938dc504ad5ed0343ca7803d3d66a131a1b51
   docs/Models/Components/BalanceSheetAssetsAccount.md:
     id: d112adf488e0
     last_write_checksum: sha1:287283cbf04959125c91484e1ec8f8fb71ff0319
@@ -1315,6 +1315,10 @@ trackedFiles:
     id: 970de35d5adb
     last_write_checksum: sha1:bd94be7756734b681b9f23b11a3b2821bfbd4027
     pristine_git_object: 5d5633e8897349ece81fc6d8ae8e0e25251ee378
+  docs/Models/Components/CreateTimeEntryResponse.md:
+    id: 69a666d1a192
+    last_write_checksum: sha1:30bab5cddc3a804e04e8b91fb87d10649e412b53
+    pristine_git_object: 3a1b7e914376c5f833dd053bd4b92a377eb26047
   docs/Models/Components/CreateTimeOffRequestResponse.md:
     id: 015d48d96b31
     last_write_checksum: sha1:750b7c6990d2568bea3fc03e181a7aa7f5caa7a4
@@ -1775,6 +1779,10 @@ trackedFiles:
     id: 23ad68ca9a21
     last_write_checksum: sha1:dcb2a3f50e3f244a91d762322490bfab4450d8e6
     pristine_git_object: 49dc786d444fc0a30c7328286fdbb2122b36d9ae
+  docs/Models/Components/DeleteTimeEntryResponse.md:
+    id: 93338fa350cb
+    last_write_checksum: sha1:b3eba686e9b6daf763b7ae915916e74beddc02c8
+    pristine_git_object: 4d963fe89bf4c10c8bdfeacf01f8ac8465e2f3df
   docs/Models/Components/DeleteTimeOffRequestResponse.md:
     id: 762aff491e26
     last_write_checksum: sha1:45aa6e7cacfa3bc6c6e3fba8cadea8bc54973b2c
@@ -1893,8 +1901,8 @@ trackedFiles:
     pristine_git_object: 912713a8134472fbd051486aeb7d7d73e7f498a9
   docs/Models/Components/EcommerceOrderLineItem.md:
     id: 734ef38b666d
-    last_write_checksum: sha1:b8a10fcac67a433281dc48eccaab481d23eb2519
-    pristine_git_object: ca53deba1f010078b4ca156186033673dcb13a7b
+    last_write_checksum: sha1:1d782d90d5844e37e4132b174268378e4ec55b23
+    pristine_git_object: de10f32cf924008520aaceaf2362da9e180f132e
   docs/Models/Components/EcommerceOrderPaymentStatus.md:
     id: 98ecb85fbf44
     last_write_checksum: sha1:8961dc00896c45b81dbb7ee1029068f564319a68
@@ -1977,8 +1985,8 @@ trackedFiles:
     pristine_git_object: db7cf42d623eb18fa5c5ceed06a2c2b1b532a20e
   docs/Models/Components/EmployeePayroll.md:
     id: 0033ba34c051
-    last_write_checksum: sha1:3f7bdbfffeb2d26b932c1ff777008bced1127363
-    pristine_git_object: f3fd78a1b466c66a87976d0420fe6f25af159b60
+    last_write_checksum: sha1:1f737ba19d3281d498090dca3106324bd658a441
+    pristine_git_object: 3244cc5bb865b6e259aace4b4e839626e0ff4c63
   docs/Models/Components/EmployeeSchedules.md:
     id: c646a3d41838
     last_write_checksum: sha1:13542ebb1b173c6c616470aad7fbc1508b3c189b
@@ -2245,8 +2253,8 @@ trackedFiles:
     pristine_git_object: f82854d000fe148140ba0b47b51518a9c840f2d4
   docs/Models/Components/Folder.md:
     id: e3fe39d4fbfc
-    last_write_checksum: sha1:1f790f237c251b99ef9b66b3fcf74535667982bd
-    pristine_git_object: c43f7b206eec2825187c2816038bae3ea91175a7
+    last_write_checksum: sha1:18068d13c6075dda90850fd4480b8ed88cd5fbe8
+    pristine_git_object: bec9f8fb27a6733fad656d16a0b5e16ce9c4bc32
   docs/Models/Components/FormField.md:
     id: cce8299b5ad2
     last_write_checksum: sha1:e5df9b9a5bc818ea986ae13819b359e9f83007c0
@@ -2281,12 +2289,12 @@ trackedFiles:
     pristine_git_object: 766823f893a0731646de3e1c7dabcd36bf1771f0
   docs/Models/Components/GeneralLedgerTransaction.md:
     id: 2e71c352a42e
-    last_write_checksum: sha1:7313d3060ed19514c64e07bf24e8a888b55f1277
-    pristine_git_object: a155faf13cc615e41eae2ad9dc2a32e20ca554c4
+    last_write_checksum: sha1:452b8bb41f40e4aae7613c9588cdc7e1b6a0d0c0
+    pristine_git_object: 7ef9164c1f5f174af0bcecfc51e35ea933c5edad
   docs/Models/Components/GeneralLedgerTransactionLineItem.md:
     id: 70832bf52ffd
-    last_write_checksum: sha1:91ea43089a31be1cfed8b27620066f9b5516b018
-    pristine_git_object: 1340c7ead3a9428475ce07bac4e8de30ff52572e
+    last_write_checksum: sha1:9d6be6a0aebff84be47375942bd6f90a0d2e521c
+    pristine_git_object: b1e607dd4a132b6f02086229e12d157b5efc0504
   docs/Models/Components/GeneralLedgerTransactionLineItemType.md:
     id: dc253c0e4325
     last_write_checksum: sha1:9d17fab83788eda54b84755c0238d874c69db211
@@ -2931,6 +2939,14 @@ trackedFiles:
     id: a0a3823cdc43
     last_write_checksum: sha1:b8f89902bc21740cbdb7ed43fc98e605e8c4370c
     pristine_git_object: 1c310dfede671998798e0723628f62772deeba80
+  docs/Models/Components/GetTimeEntriesResponse.md:
+    id: f32e5afab3a3
+    last_write_checksum: sha1:7d3c3f65cee907ed9210f060ff45eb73491fc13f
+    pristine_git_object: 8614a0435912552c57204fe7b94e1c3354079d76
+  docs/Models/Components/GetTimeEntryResponse.md:
+    id: 865bf60c4f53
+    last_write_checksum: sha1:b0af74d4ff9787e0f8db67319e7f0fea875c7c08
+    pristine_git_object: a199762f9010b3a18fc61f87e471c45726cc7b0e
   docs/Models/Components/GetTimeOffRequestResponse.md:
     id: ac5deb01ebe3
     last_write_checksum: sha1:addae466bce7564f1bf95e1ca539e533c097be7b
@@ -3493,8 +3509,8 @@ trackedFiles:
     pristine_git_object: 8a96fa883f75c35e6459f2066a30d8009c820799
   docs/Models/Components/ListT.md:
     id: 8249fd9645b9
-    last_write_checksum: sha1:f90a8e56097b9a4cc5b08e5de4b23c9e89bb4736
-    pristine_git_object: 297d4a950ce61a4decf12334627af5c4c5d6db5b
+    last_write_checksum: sha1:2424ef85c3f6cad6f8b98d0b5cbbe65c449129db
+    pristine_git_object: 04f224aafe47529bdecfa3052400fb4a4db545d0
   docs/Models/Components/ListType.md:
     id: 58f119d98f4d
     last_write_checksum: sha1:c92f4f0559aac02e4d80e4d9cbfce97771513743
@@ -3741,8 +3757,8 @@ trackedFiles:
     pristine_git_object: 658d4da6c37a866e856a181e0e11d2d690f58681
   docs/Models/Components/Payroll.md:
     id: c93024fe17be
-    last_write_checksum: sha1:35214989b11f89767d1de516f33fe3ffae4ca7a2
-    pristine_git_object: 0dcb87b5a12fbea09abcc8fc7f8ed864e6d797fb
+    last_write_checksum: sha1:bd9ea6ecdf847c5a8fc54903313622ecd4ed2b6b
+    pristine_git_object: c35b5fedcdc768328012562f139584dc9c7511a3
   docs/Models/Components/PayrollTotals.md:
     id: 41d5620e92e4
     last_write_checksum: sha1:ed2e61431dfded705cb7fa804785bfa6b6850ee4
@@ -3805,8 +3821,8 @@ trackedFiles:
     pristine_git_object: f50022039abd3622bcc922072b4303ef92960ed6
   docs/Models/Components/ProfitAndLoss.md:
     id: 951768c39056
-    last_write_checksum: sha1:593f5268564de38a22f2081956b8e4d74840c2ac
-    pristine_git_object: 9b55163e5d49ec4dbf60caf8093a35f3b470552f
+    last_write_checksum: sha1:d694985190e1ee3d7602e95d28d0fbe54895f992
+    pristine_git_object: 50838405f1701a37e56c6d167237e1a49302ef04
   docs/Models/Components/ProfitAndLossFilter.md:
     id: 8c94b0976307
     last_write_checksum: sha1:f408073545d73cc04b7330c9dcdc673dd7752384
@@ -4081,8 +4097,8 @@ trackedFiles:
     pristine_git_object: 2b0063c4fcfc1ba443ab72ec77a502aedcabde5f
   docs/Models/Components/Schedule.md:
     id: 5c919cc5e452
-    last_write_checksum: sha1:b0a2a9de5896b867bdcf00153e53b883e3d0e378
-    pristine_git_object: 544804ebd53b53bc16267c751d5868c9f347af93
+    last_write_checksum: sha1:7b76961044b35fdf16d16059977bfa40de50926c
+    pristine_git_object: 991d98305ce8c3baca7d94f0f6fd18ffd7fc696a
   docs/Models/Components/ScheduleStatus.md:
     id: dd59a2b4fd19
     last_write_checksum: sha1:55bb6e1e9735bc2f5940a6a4578827a8889c3c6d
@@ -4315,6 +4331,38 @@ trackedFiles:
     id: 04c3baf29127
     last_write_checksum: sha1:27cf8adb061739ebdffb2d206ebf270895dc6a7b
     pristine_git_object: a13cc9e23e2626640c2bc97f27b41e51ae47dff9
+  docs/Models/Components/TimeEntriesFilter.md:
+    id: 94ec01fe4506
+    last_write_checksum: sha1:1e1f892f85de3bb8f017bee88abeda903c625aa4
+    pristine_git_object: 8e386f03c1458c3c5478dd29de4d49bf850785b6
+  docs/Models/Components/TimeEntriesSort.md:
+    id: ae0a00479005
+    last_write_checksum: sha1:696fd71494141abc8efcbcb27b3e56d4f6d5a181
+    pristine_git_object: 9f1c7f480a93aea38692cdd7390552a65128ccf5
+  docs/Models/Components/TimeEntriesSortBy.md:
+    id: d8352b825493
+    last_write_checksum: sha1:37ce6f44d3f83e7f01236545deb60d9e63708c40
+    pristine_git_object: aab9ec581bfd832748040ec276a08f27153940f7
+  docs/Models/Components/TimeEntry.md:
+    id: e5d944cee2a9
+    last_write_checksum: sha1:3726132eaad63784405c43a38c5368a90c273390
+    pristine_git_object: b12f54a2f8d490081b1a68a73e00c10227db6bd8
+  docs/Models/Components/TimeEntryInput.md:
+    id: 5c489febf017
+    last_write_checksum: sha1:a6ae682476d1e61dbb02f072327615eb2b31f0e6
+    pristine_git_object: 8d79e1bd53507ce351dc1d84350a6cc004e04fca
+  docs/Models/Components/TimeEntryStatus.md:
+    id: 36edf3775927
+    last_write_checksum: sha1:3947433b9842fed61325aa2b80d32895a7c4edcd
+    pristine_git_object: 8863ce3c9c9b296f14edbc5000ace9ca62ae92e7
+  docs/Models/Components/TimeEntryUpdateInput.md:
+    id: 2d02632108ec
+    last_write_checksum: sha1:aad6c53f24d13efc1e0aa5e12e1159a25f6f0541
+    pristine_git_object: c0a65a00c16eb27ce114e5ee6fd5783fd653491b
+  docs/Models/Components/TimeEntryUpdateInputStatus.md:
+    id: 87e469d90529
+    last_write_checksum: sha1:989dceecfe959c874c7b9daad99a55c45703db5d
+    pristine_git_object: 5b0fb899e3f5fad70efa774c1057dc41cb956378
   docs/Models/Components/TimeOffRequest.md:
     id: 40c3ef2cf0c2
     last_write_checksum: sha1:6cc0fd69fb8650f754c94a57270dcb5ceea68c48
@@ -4373,8 +4421,8 @@ trackedFiles:
     pristine_git_object: ee2713bfff86ff8860431d77e86ec94e3c13b3c4
   docs/Models/Components/TrackingItem.md:
     id: eb394d3aae93
-    last_write_checksum: sha1:0c8203c5df37ff14429718b515afa98242c355c8
-    pristine_git_object: 3c9f5cedb5749f2f69204c8ca21f3f4454fad6b4
+    last_write_checksum: sha1:c9376b879e3e973de697e4a9233892b72e2828e0
+    pristine_git_object: 295aac68cf261b9c8a22ad088c0977ca6367de71
   docs/Models/Components/TransactionType.md:
     id: 556898f9ef43
     last_write_checksum: sha1:92d66bbff9c68bded27cdc19c161237ac48417c2
@@ -4385,8 +4433,8 @@ trackedFiles:
     pristine_git_object: 9d33fb59c1bee6ef736a0a83382788e6c6271ff7
   docs/Models/Components/TrialBalance.md:
     id: 5c48954f65f9
-    last_write_checksum: sha1:2848a427cd4c645c00398a2280e9fe59a6e11874
-    pristine_git_object: 03bdfe3736cd303dc17fcbc2837fa1d1a55b4545
+    last_write_checksum: sha1:9b16b3326a9233466d1ea0eec2a5b76e7239b977
+    pristine_git_object: a37e2a68a2dd803424be8acde3582f8acdf7e933
   docs/Models/Components/TrialBalanceFilter.md:
     id: c27361eec638
     last_write_checksum: sha1:f92b1e011a60458b400d1cc5058f0b7b62ed3a5c
@@ -4425,8 +4473,8 @@ trackedFiles:
     pristine_git_object: 3bbced95a987e007988e93cef0c0afe623982616
   docs/Models/Components/UnifiedFile.md:
     id: d7c5e1ee6eb2
-    last_write_checksum: sha1:a821a905841f23d34dea39dad030f0248d110ae6
-    pristine_git_object: 1b4957377d467b78166cb3b7ca1efc1bc75e2d60
+    last_write_checksum: sha1:202793a2feb2a0c4263858dc2de704768ddf17a9
+    pristine_git_object: 204c9939ff172cc4afa6a24a172c0e298c683dfc
   docs/Models/Components/UnifiedId.md:
     id: 22e834a27954
     last_write_checksum: sha1:74b2ffa022f94422c0a1f184236ab3a8a41fdfe1
@@ -4683,6 +4731,10 @@ trackedFiles:
     id: 2e76522bcea7
     last_write_checksum: sha1:aed67f1f9221fe2183b1a9e476fcb87c8e509f7e
     pristine_git_object: e9e4e89d87c5709a94d43783e4bdc01dc80f75f4
+  docs/Models/Components/UpdateTimeEntryResponse.md:
+    id: a5efb175c644
+    last_write_checksum: sha1:d6fd17e98138eed6be31f87ee94f634e9a2e08f2
+    pristine_git_object: 4a26dc565f20147d03a14ceda5d9ff79e6771c89
   docs/Models/Components/UpdateTimeOffRequestResponse.md:
     id: ee2c22e40661
     last_write_checksum: sha1:0a8598c7fdb1a087a8c01ecb5f5249a01372e183
@@ -6351,6 +6403,46 @@ trackedFiles:
     id: 59010b4cc062
     last_write_checksum: sha1:af46b39d970463fe82ca08fd7d2f64d8b9aa696b
     pristine_git_object: 5540610bc7d23e770710d0671cb0e8a0eb033e55
+  docs/Models/Operations/AccountingTimeEntriesAddRequest.md:
+    id: fecbaf7f9c16
+    last_write_checksum: sha1:01d015a5218bc5e87bbe08bd75150c764bf010e6
+    pristine_git_object: 4c86661c995b0cd1a94e7273d0fd7f7ab3c070ca
+  docs/Models/Operations/AccountingTimeEntriesAddResponse.md:
+    id: 9d9a2bc2c776
+    last_write_checksum: sha1:3a02d01f1e8800b21f5a4ff5fbb445cffccffb7b
+    pristine_git_object: f67cf1f506a9e59f43c35a93ca89635b271cbf17
+  docs/Models/Operations/AccountingTimeEntriesAllRequest.md:
+    id: 25369b66524d
+    last_write_checksum: sha1:3d0a8c663cdf4e44719756554b3a0544f30326ec
+    pristine_git_object: b1434717b4fcff964968d61691948aac0c1e4489
+  docs/Models/Operations/AccountingTimeEntriesAllResponse.md:
+    id: decd3c37bd28
+    last_write_checksum: sha1:7167e5ac59957da2ba42b93a0015fc43fac4f19b
+    pristine_git_object: c6d8e08c13a7a1ea45e0a77a7b3ba2c54a851f55
+  docs/Models/Operations/AccountingTimeEntriesDeleteRequest.md:
+    id: 1fc9fd1addec
+    last_write_checksum: sha1:444d006a543d851558acfcb5715c8ed4c539a119
+    pristine_git_object: 67c3d98ba8b5f1e832bd282d7b9ad3b014c9950c
+  docs/Models/Operations/AccountingTimeEntriesDeleteResponse.md:
+    id: 5cd8eec52ef5
+    last_write_checksum: sha1:6e7be50ae54329d7a1668ec589a9f5d942710fdd
+    pristine_git_object: b12f64e9235eec56b798ddcf85d89f3d90e61ac2
+  docs/Models/Operations/AccountingTimeEntriesOneRequest.md:
+    id: 0b0bdf5e51fc
+    last_write_checksum: sha1:2820d7018f12bb63a70e0976035547e6159d226b
+    pristine_git_object: d70b56c0e71f5f4ffe8fd974515ecde8042a16e8
+  docs/Models/Operations/AccountingTimeEntriesOneResponse.md:
+    id: 49393a7a49f3
+    last_write_checksum: sha1:4e0bbea3c98bfc0b39b2426ed2268661773d4719
+    pristine_git_object: c611cc1cd5db123f77a4821c4060192a82cad3a0
+  docs/Models/Operations/AccountingTimeEntriesUpdateRequest.md:
+    id: ffab6cc16d09
+    last_write_checksum: sha1:55a9436861f01a589c8674e1c98c58608cff72eb
+    pristine_git_object: ae679eddfa604ca963fa2f47f42ddb8ed2a70af6
+  docs/Models/Operations/AccountingTimeEntriesUpdateResponse.md:
+    id: 7a738e9f5027
+    last_write_checksum: sha1:69dfac0c1722a8a88b28fd72ccb56667c51245bb
+    pristine_git_object: 0270a3fd2d46eed156d148fe04f5cd7ed40482a2
   docs/Models/Operations/AccountingTrackingCategoriesAddRequest.md:
     id: 7e0e4c844306
     last_write_checksum: sha1:5d2f8d1f414ffb0c6eb7f699f46244cec7811336
@@ -8403,6 +8495,10 @@ trackedFiles:
     id: 6358000da833
     last_write_checksum: sha1:b37bcbad4adce9f06c18a2f4280416c2bad4f7b9
     pristine_git_object: 2464391c763f76acaba746e231808d7ec82b919a
+  docs/sdks/timeentries/README.md:
+    id: cce86ed4959c
+    last_write_checksum: sha1:574d673fa0244233ef5645fae61ada284c8dce81
+    pristine_git_object: e4309ec5b91c28ba97253e4dd299321b02cac8f0
   docs/sdks/timeoffrequests/README.md:
     id: e94091d49fcb
     last_write_checksum: sha1:ac8221ba24764bea83d705c198e0ccf73b941a58
@@ -8449,8 +8545,8 @@ trackedFiles:
     pristine_git_object: 40eb9bfbea10383ae16ce195da9113bb2abfc586
   src/Accounting.php:
     id: 83fb9a38ca01
-    last_write_checksum: sha1:279e2c936acf51dcbc562b63699fa92760364408
-    pristine_git_object: e8548fc72c4a3dcfa0532a54924bafae2375fb45
+    last_write_checksum: sha1:8e58064c5db72acb951a814b9223c1382eebc70c
+    pristine_git_object: cb2d54fed6e8c16358c9f40e44c114c51f63045e
   src/Activities.php:
     id: a8e2e67cf1e0
     last_write_checksum: sha1:fe0b352a2d8ed4d2c89602380ffd40e1742ed80e
@@ -8873,8 +8969,8 @@ trackedFiles:
     pristine_git_object: b83c8d476f2da26a9721e66df788ab24e620a45f
   src/Models/Components/AccountingConnectionCompany.php:
     id: c480f7f85095
-    last_write_checksum: sha1:ea53c606a9a9beef564d34f774b62f3b68b55ce5
-    pristine_git_object: 540217d01373f98cef0eeaffa948a986598f3623
+    last_write_checksum: sha1:ad3e7ce7970b20dc07b639b52220c054885b4ade
+    pristine_git_object: 0c9fe2ee50e1e68f1edcd78dd367d06a07ae68b9
   src/Models/Components/AccountingDepartment.php:
     id: ec647013f459
     last_write_checksum: sha1:b3f2f6fb81960f363c849f163ae7fd121a9676e3
@@ -9137,8 +9233,8 @@ trackedFiles:
     pristine_git_object: 12223220031acc08752e9b8b4e741344f548f6d5
   src/Models/Components/BalanceSheet.php:
     id: 8d6f121eb6a3
-    last_write_checksum: sha1:f5044606a2423ec62da3a331cb03d9ce19ca514c
-    pristine_git_object: 361d529673599e23d62ebc234775229f4a1a34db
+    last_write_checksum: sha1:88507047d12b359ea3f02fb8e0ef9615db80483e
+    pristine_git_object: 795682624445782029cfc88886a0eb59a8d5b8c0
   src/Models/Components/BalanceSheetAssetsAccount.php:
     id: 28d0321aaf4a
     last_write_checksum: sha1:21d095a60bb7a261165d983497fe096c0d436d63
@@ -10103,6 +10199,10 @@ trackedFiles:
     id: 4f7fca755719
     last_write_checksum: sha1:1618de415aa96ea8e10e93be0d2aaa256942ec40
     pristine_git_object: 818740cca8baed113d704dc9fd4f4315801c00de
+  src/Models/Components/CreateTimeEntryResponse.php:
+    id: 4d4fd39b3c2c
+    last_write_checksum: sha1:6e42a1cfc2009045d31cd6cd5c0482cecb88da7f
+    pristine_git_object: 5c66489efa7cd2acc94a650ba8cf14eae5fe384c
   src/Models/Components/CreateTimeOffRequestResponse.php:
     id: edb902aea035
     last_write_checksum: sha1:1b2b5c174fa26acb3795de8ba385ffa259cb8742
@@ -10539,6 +10639,10 @@ trackedFiles:
     id: 71645579ebc2
     last_write_checksum: sha1:2350d6ffb50e225f388e656eae4d82e211c09639
     pristine_git_object: 5a84a8e6cad6859f4122bd3565ab513d7651dca5
+  src/Models/Components/DeleteTimeEntryResponse.php:
+    id: fa344f763c25
+    last_write_checksum: sha1:9c9505d1b9592022d20bb08326d52cad92d2089f
+    pristine_git_object: d1cf0705225ec2ee41664631c9d5355a36e43f43
   src/Models/Components/DeleteTimeOffRequestResponse.php:
     id: 2b18d9ab0706
     last_write_checksum: sha1:8b2f5d1dccc51af0c195e8502467c86e399913ca
@@ -10653,8 +10757,8 @@ trackedFiles:
     pristine_git_object: 04fc4d7f5174fe5e67022fadda96ab93dce8d4de
   src/Models/Components/EcommerceOrderLineItem.php:
     id: a906ae5c6201
-    last_write_checksum: sha1:4e912da61543dcb504b548acdd9eefc5ea35c03e
-    pristine_git_object: 59ff92d82b5b770b556e774d82883dda4043d5d7
+    last_write_checksum: sha1:d700cf2acc96b6ed40f6545e8435a19b14eb0205
+    pristine_git_object: 6c7dfcfbe9913271745555bee1b78d36ab030ab1
   src/Models/Components/EcommerceOrderPaymentStatus.php:
     id: 89836c77613a
     last_write_checksum: sha1:24ce01181db8d4fb0df5a84bc2d57fa9410bb93c
@@ -10737,8 +10841,8 @@ trackedFiles:
     pristine_git_object: 141508a7ccb41d8bedfd99e4da294a39cc873010
   src/Models/Components/EmployeePayroll.php:
     id: 73b189478331
-    last_write_checksum: sha1:18805e2a58ac9b1db6e75cae2cf75e1366f9b541
-    pristine_git_object: 4351396af02b9420603563acf775f226a269687e
+    last_write_checksum: sha1:8cf7aed572be69a8e3386a0de6b277cb8161f9b1
+    pristine_git_object: 9cc876d0e0e18fd09ba097f643d36d2866427b99
   src/Models/Components/EmployeeSchedules.php:
     id: 265f29f3aa8e
     last_write_checksum: sha1:e8eb76ae7944982cb7f29e691f01ec6b36c129c8
@@ -11001,8 +11105,8 @@ trackedFiles:
     pristine_git_object: bcc5b61fd97a9de84774c20900819e80f461f5c6
   src/Models/Components/Folder.php:
     id: d4654d8b3aeb
-    last_write_checksum: sha1:e12b7145e7d5c3d72822dc8f2a1e4f1a17c1f8a2
-    pristine_git_object: b3dccaf7d63e043582a40cef6ba0cc5cb5bc4458
+    last_write_checksum: sha1:a8495d4504d68f54d79e2032e6be15721af4bc5f
+    pristine_git_object: 040f153e2cc47ac56e6688bbd56dec4fb1ffe068
   src/Models/Components/FormField.php:
     id: e42e030a8b6b
     last_write_checksum: sha1:93f4ed504c2b0362daa3bf781793ba096c3628d6
@@ -11033,12 +11137,12 @@ trackedFiles:
     pristine_git_object: 4a120ed30cca2933e6f8dac63de2caa892327941
   src/Models/Components/GeneralLedgerTransaction.php:
     id: 0708f95fcc73
-    last_write_checksum: sha1:7d360e46424e8b897e9cd77f52ec35eed9c2249a
-    pristine_git_object: 1e44972553b9a7d971eefaf68a4cb8115edec3fc
+    last_write_checksum: sha1:2d584f6175b0d56d8d63b344b4f663a9cb3a9f4d
+    pristine_git_object: dc69f9610357be9e021f85dc1367cf52511a0003
   src/Models/Components/GeneralLedgerTransactionLineItem.php:
     id: c9ce1221816a
-    last_write_checksum: sha1:c05b85ab44a7520842764583524b94060ccb5d61
-    pristine_git_object: 5f436b082c760a39a380a8ea3c14ed1ada55d478
+    last_write_checksum: sha1:cca669205a7a71dc474a111dd4d709033ceffb1a
+    pristine_git_object: 132f5e93134988a28ffe92417c3eb103ee8df394
   src/Models/Components/GeneralLedgerTransactionLineItemType.php:
     id: f277680a9de2
     last_write_checksum: sha1:42f9d91fcc8ee55469c852e433e7c3897df9e5dc
@@ -11683,6 +11787,14 @@ trackedFiles:
     id: c1a608b0203b
     last_write_checksum: sha1:a5891fbca59def96258d088ef81c90d0a7a028d2
     pristine_git_object: 2158618a71a47b0b8eddba3db28aa1802275faa2
+  src/Models/Components/GetTimeEntriesResponse.php:
+    id: 7b022754cf3d
+    last_write_checksum: sha1:4681a63651fad2f99ad8d1b1a4a9f3184f289f32
+    pristine_git_object: 7ddecc8c3a26d6169ff81e5cb81410c0635d9a68
+  src/Models/Components/GetTimeEntryResponse.php:
+    id: e401d0bae066
+    last_write_checksum: sha1:a7960422001a495374ffa0b3c986f1b92cb08567
+    pristine_git_object: 9ee37edf8d2ac3a0b0c02da4fc4fb25025217feb
   src/Models/Components/GetTimeOffRequestResponse.php:
     id: 2083bb7263f1
     last_write_checksum: sha1:de38e19c112a8e8c9f04032add15021e88885cda
@@ -12245,8 +12357,8 @@ trackedFiles:
     pristine_git_object: 4288a5b2c70263214168421b71e31f0b7b269ca3
   src/Models/Components/ListT.php:
     id: ba7d5ef0d930
-    last_write_checksum: sha1:0717fc18d88dbad35434d13bc6b2c57cf759e295
-    pristine_git_object: 33b37a1798695408e3e504241b727c20722516be
+    last_write_checksum: sha1:af684ecc3446dc906c75ee2607daa9e78cbdb107
+    pristine_git_object: 33edbad5651632e3e6a90169dc2701a192af8528
   src/Models/Components/ListType.php:
     id: 46f8a5501922
     last_write_checksum: sha1:af351500048d24fd76b5865c5b1573419bf31936
@@ -12493,8 +12605,8 @@ trackedFiles:
     pristine_git_object: c4faadedbaa8d6743a9a17fa4b87a237b0c5b38a
   src/Models/Components/Payroll.php:
     id: 71933994c8d4
-    last_write_checksum: sha1:adfdf35d5d8258f73e644d9168eda26f01579896
-    pristine_git_object: f4f080508e05e77b81e8237ec7e6300ba49e985f
+    last_write_checksum: sha1:e036d92c52a7e7884036e453711848107c269309
+    pristine_git_object: b5c88fcb406c2d2236411ae6b65d8a213a165c88
   src/Models/Components/PayrollTotals.php:
     id: 3e180c118caf
     last_write_checksum: sha1:8148d4c9db5341dbc46111fcebdbb37b5526236c
@@ -12557,8 +12669,8 @@ trackedFiles:
     pristine_git_object: 8e2ad6338a4ce599b8a85fff05d5293b8e84c6cb
   src/Models/Components/ProfitAndLoss.php:
     id: bf8affe16ba9
-    last_write_checksum: sha1:abad79e165b4984a96394a7e2f8dcd2b99fb786b
-    pristine_git_object: ed15629c4fd0ff1323d0758b65601c26f42259f0
+    last_write_checksum: sha1:40563ec3fa21d9ea32798b1affe7b64ed95ffbc4
+    pristine_git_object: b112e5eb0556e78a07ba352d4d8f689bb17f928c
   src/Models/Components/ProfitAndLossFilter.php:
     id: 92aa1ded31bc
     last_write_checksum: sha1:e85c89c41704ae869a34930c5809c5033e9b6f19
@@ -12833,8 +12945,8 @@ trackedFiles:
     pristine_git_object: ea28232d0a0d98f0e21f98c24914d23e3c2b895a
   src/Models/Components/Schedule.php:
     id: 628db11d7b23
-    last_write_checksum: sha1:39c49bb33a375644b8c6699c8e53dfdc2ee313b9
-    pristine_git_object: c8c722895f1b27549240b5d72f6576797d967e61
+    last_write_checksum: sha1:caf7fc93750ef6b432da9e139f4566c596930a06
+    pristine_git_object: b03f7a621097c92685069e449dbfe6dd5e75c899
   src/Models/Components/ScheduleStatus.php:
     id: 861c1a652eab
     last_write_checksum: sha1:6d440ca15dea90ca47c74b4d2d52ba3f90e540bf
@@ -13067,6 +13179,38 @@ trackedFiles:
     id: 7a0076d91308
     last_write_checksum: sha1:7ca115a9c1e85ecba073e806a6b7a91d0857378c
     pristine_git_object: 2fa050c6fab9de8f732b7c99cc8ae5a6d903a92d
+  src/Models/Components/TimeEntriesFilter.php:
+    id: b7f96f047e0d
+    last_write_checksum: sha1:651bc298d1e4fe725822ce3a1408eca70fac3456
+    pristine_git_object: 0d5e4234724a512a2ca512568baae63259b76039
+  src/Models/Components/TimeEntriesSort.php:
+    id: 48bce28bbde1
+    last_write_checksum: sha1:b9268faf4bae034bd2bf59f735c300b918cc7138
+    pristine_git_object: d917dfdcd4c518a94b269c39108ceaec61653bef
+  src/Models/Components/TimeEntriesSortBy.php:
+    id: d02d5de5d871
+    last_write_checksum: sha1:645def9337fe5a0f4f62b6de1083bdeb1671c3d2
+    pristine_git_object: 86f759cac8c4cc75e6e20f4e7b8f0a942ecb35a7
+  src/Models/Components/TimeEntry.php:
+    id: "521070793e59"
+    last_write_checksum: sha1:2a5b3620e11aa4d3d676b65bdf27653619700fd0
+    pristine_git_object: 2fd2517b4f1ec4a6e42b7b6756f7d74559c3c82f
+  src/Models/Components/TimeEntryInput.php:
+    id: cb0a643434a6
+    last_write_checksum: sha1:eea79d994c27af1c32cb6c484a4d17d0cc2114d6
+    pristine_git_object: 97f2c26fdbb1452c99d35edeacfd02ecdbfdab76
+  src/Models/Components/TimeEntryStatus.php:
+    id: 990eed07b6dc
+    last_write_checksum: sha1:9454d2f3fefd9a38532fab1da1578c34482761e3
+    pristine_git_object: 39f720ab190138beb02e910e52e5850116d639a1
+  src/Models/Components/TimeEntryUpdateInput.php:
+    id: 0a7efa61dcc6
+    last_write_checksum: sha1:b29c0d175773acc78148bfa5f197bf198f3b87a9
+    pristine_git_object: d1d89c4b8cf9f27aa56026471f08274b1289a402
+  src/Models/Components/TimeEntryUpdateInputStatus.php:
+    id: 0ba30eae927a
+    last_write_checksum: sha1:189ddf2a733a2d8af39b9f4bb4e480e081c9d24d
+    pristine_git_object: b87b1a923c559429ca97ca33fc8c0341e084b0cc
   src/Models/Components/TimeOffRequest.php:
     id: d679fd44fd12
     last_write_checksum: sha1:f2467feb8f8f7e1fb6649010566b1dbb6aae19db
@@ -13125,8 +13269,8 @@ trackedFiles:
     pristine_git_object: b843bbc6b830033b4ec5778178996f9d935776a0
   src/Models/Components/TrackingItem.php:
     id: 1b20e4d28f33
-    last_write_checksum: sha1:e4df655286cd1495bc70ee5c3674ec45db60731c
-    pristine_git_object: c32365372409d31baec01ccc386f2b6e0aa637bf
+    last_write_checksum: sha1:5b519e418df25366fcfcb153cd4062b2bbbea5cc
+    pristine_git_object: 9b24ed3f4060817a71b6c5e952b90e21b8e7751d
   src/Models/Components/TransactionType.php:
     id: 51cbf1e994ef
     last_write_checksum: sha1:2aa06d2e099aafc8de973ddd70684b5de4ce9249
@@ -13137,8 +13281,8 @@ trackedFiles:
     pristine_git_object: 1c8424dead3ec21b318bc7601d02c8f26eff3c3b
   src/Models/Components/TrialBalance.php:
     id: 4b9169636d24
-    last_write_checksum: sha1:a2f99e230689d867a0e614b62547a9ac00efad2e
-    pristine_git_object: 1798c3a964dff3d8342ce5c11c74f25792070968
+    last_write_checksum: sha1:1592fba28326bcc0dadca8ee4bb28e5f899db1ee
+    pristine_git_object: 97e27517f7845b1e903e50aca1bb55226274b792
   src/Models/Components/TrialBalanceFilter.php:
     id: 017b763a54ea
     last_write_checksum: sha1:810df607e0ab5f8765956c2d9a612540143d4869
@@ -13177,8 +13321,8 @@ trackedFiles:
     pristine_git_object: 55b0b4e23542bb073d3a99ef0b8a55b5b633807b
   src/Models/Components/UnifiedFile.php:
     id: 51c1b6f2500a
-    last_write_checksum: sha1:eb70f2e34f7c1350957b9e4226dc0dd41e9ec0ea
-    pristine_git_object: 8ff115bb15317a3d5a911189551574d70c037802
+    last_write_checksum: sha1:b67140b881f6558f16e9e089dc1d98b92eab4732
+    pristine_git_object: ccf3f18de0d670418c1787505aa476ac268cd4b1
   src/Models/Components/UnifiedId.php:
     id: 062c2a21c71c
     last_write_checksum: sha1:f727d980fa4670259acf6f555fe6e7e3082fb2ac
@@ -13431,6 +13575,10 @@ trackedFiles:
     id: 0783a0cdc024
     last_write_checksum: sha1:d4d082541ff989ac3e7174dab854defd0e8f39c4
     pristine_git_object: 5501eed943597016403d1aae9dd33bc03d52ed58
+  src/Models/Components/UpdateTimeEntryResponse.php:
+    id: 153019b9e4a2
+    last_write_checksum: sha1:3ab8c7625cd936992aac10cec0375ccd5c53cb62
+    pristine_git_object: 77f5f065942c76777ab497ea94dbd51f94430329
   src/Models/Components/UpdateTimeOffRequestResponse.php:
     id: 7701afec2957
     last_write_checksum: sha1:fe8fb4dfbc19329e9faa7a0834df7d4b5468316d
@@ -15099,6 +15247,46 @@ trackedFiles:
     id: 00ecfb1d732c
     last_write_checksum: sha1:be410b841a9ad39ed6f6139a3ebb83fb3287de68
     pristine_git_object: 8faa52c725c3096ba402f1b4a883e79b5b5a1990
+  src/Models/Operations/AccountingTimeEntriesAddRequest.php:
+    id: 16aac7280a81
+    last_write_checksum: sha1:9de78a556be7553df39d2a82f3ad25de39bed19e
+    pristine_git_object: ed2c78eb9522afdb5beb2f50b6e32a61657851e3
+  src/Models/Operations/AccountingTimeEntriesAddResponse.php:
+    id: ef9ea9e54e7f
+    last_write_checksum: sha1:6eee9ff728ec89ea1ee28db4130462316afefed0
+    pristine_git_object: f477b49176317d58d1eee798bc91d1374c3dc7af
+  src/Models/Operations/AccountingTimeEntriesAllRequest.php:
+    id: d820b358ceec
+    last_write_checksum: sha1:ec653865ad8b8acb00ce64d57a0195ae7a13116a
+    pristine_git_object: d1e41f85dee73b2612f2fcac496b741d1e4cccd1
+  src/Models/Operations/AccountingTimeEntriesAllResponse.php:
+    id: 4341c29a2b38
+    last_write_checksum: sha1:606c5357ccc4c5e400647af22100a98c9a0a243b
+    pristine_git_object: 76615a86fa07c1a4531ed32e9eaa2a2053b10c2d
+  src/Models/Operations/AccountingTimeEntriesDeleteRequest.php:
+    id: c5708b264530
+    last_write_checksum: sha1:3969d70486155db153dea9f93179cf8c437a648a
+    pristine_git_object: 59e69455738b99a7677da415e8900a87e160dba6
+  src/Models/Operations/AccountingTimeEntriesDeleteResponse.php:
+    id: 6ef7c95dbabc
+    last_write_checksum: sha1:15d7ea1a14de69f7feba4adc1b771d2fb6a35509
+    pristine_git_object: be282c46892f1b91d94ddb9204f8e1dac90c3437
+  src/Models/Operations/AccountingTimeEntriesOneRequest.php:
+    id: 9138ef680135
+    last_write_checksum: sha1:84c430b79b8c4c0e20c887f6012c6dabbee5e9eb
+    pristine_git_object: 42daea65145a5935d570047429f310aaa5089ced
+  src/Models/Operations/AccountingTimeEntriesOneResponse.php:
+    id: 3b36f0d43aca
+    last_write_checksum: sha1:36cbc8e3bc243e27d9c64db689fddedaf9cef70e
+    pristine_git_object: 6da59cb6bcc8b14c93ed599ce24bb94c4be2f5de
+  src/Models/Operations/AccountingTimeEntriesUpdateRequest.php:
+    id: 4711c07e7770
+    last_write_checksum: sha1:dc12187db44df5e2288f048f1f8e4769eb64628d
+    pristine_git_object: bb80928a68a4f3d27182577487906cf1a76ea438
+  src/Models/Operations/AccountingTimeEntriesUpdateResponse.php:
+    id: b544e5f957ec
+    last_write_checksum: sha1:e1c25a83f18d3325a536bf607cbc869d866625ce
+    pristine_git_object: 9cd21525d1c0ffb3299df64725cfa13ae0257d6b
   src/Models/Operations/AccountingTrackingCategoriesAddRequest.php:
     id: 329a8177809e
     last_write_checksum: sha1:40ae7dca0e74bc25eb6814c57cf26a6aacf18805
@@ -16825,8 +17013,8 @@ trackedFiles:
     pristine_git_object: 8ef8e3e4d3a0bbff2d3fb75ca918bc3565670217
   src/SDKConfiguration.php:
     id: 9d60ab0bec0b
-    last_write_checksum: sha1:9cd430e14875c9ab08117b8dc8e5e3e6941e6b55
-    pristine_git_object: 4944e31519a2de9fd80caf8d8a23830b0671adf4
+    last_write_checksum: sha1:05e2f043d2def82890111a9a17816df97de40e2a
+    pristine_git_object: 94363e483f94e6f9df10ba8816d0c536204535de
   src/SalesOrders.php:
     id: a67e3e60cdb7
     last_write_checksum: sha1:746d92ce4041a1411f678be9f777568a8c9724c8
@@ -16863,6 +17051,10 @@ trackedFiles:
     id: 30b9b2bf23ee
     last_write_checksum: sha1:96bed167fe7654424babf9e7e06b8b3110ed78ee
     pristine_git_object: e21c2b9a22dff2ebd4b325e5c9f30d1d1375cb5a
+  src/TimeEntries.php:
+    id: 5ef5c2ca0e4f
+    last_write_checksum: sha1:bcf6e47b70bfef472a15ab7d00243c47030a0bf4
+    pristine_git_object: fc273e9927d099841fd4517609e9402de7eb51e8
   src/TimeOffRequests.php:
     id: be0891666431
     last_write_checksum: sha1:a536579c2ea2c7ee07c8327735767a2ef7bb6351
@@ -35493,9 +35685,182 @@ examples:
           application/json: {"status_code": 422, "error": "Unprocessable Entity", "type_name": "InvalidStateError", "message": "Invalid State", "detail": "Unprocessable request, please verify your request headers and body.", "ref": "https://developers.apideck.com/errors#invalidstateerror"}
         default:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+  accounting.timeEntriesAll:
+    speakeasy-default-accounting-time-entries-all:
+      parameters:
+        query:
+          raw: false
+          limit: 20
+          fields: "id,updated_at"
+          filter: {"updated_since": "2026-09-01T07:43:32.000Z", "start_date": "2026-09-01", "end_date": "2026-09-30", "project_id": "123456"}
+          sort: {"by": "transaction_date", "direction": "desc"}
+          pass_through: {"search": "San Francisco"}
+        header:
+          x-apideck-consumer-id: "test-consumer"
+          x-apideck-app-id: "dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX"
+          x-apideck-service-id: "salesforce"
+          x-apideck-company-id: "12345"
+      responses:
+        "200":
+          application/json: {"status_code": 200, "status": "OK", "service": "quickbooks", "resource": "TimeEntries", "operation": "all", "data": [{"id": "12345", "downstream_id": "12345", "employee": {"id": "12345", "display_id": "EH", "display_name": "Ester Henderson"}, "supplier": null, "user_id": "740add2a-a703-4b8a-a670-1093919c2040", "transaction_date": "2021-05-01T12:00:00.000Z", "start_time": "2026-09-01T09:00:00.000Z", "end_time": "2026-09-01T13:30:00.000Z", "hours": 4.75, "customer": {"id": "12345", "display_id": "CUST00101", "display_name": "Windsurf Shop", "company_name": "The boring company", "email": "boring@boring.com"}, "project_id": "12345", "task_id": "7be77337-feec-4458-bb1b-dbaa5a4aafce", "item": {"id": "12344", "code": "120-C", "name": "Model Y"}, "rebilling": {"rebillable": true, "rebill_status": "billed", "linked_transaction_id": "txn_abc123", "linked_transaction_line_id": "line_xyz789"}, "hourly_rate": 75, "cost_rate": 35, "description": "Roof tear-off and underlayment", "status": "approved", "department_id": "12345", "location_id": "12345", "company_id": "12345", "tracking_categories": [{"id": "123456", "code": "100", "name": "New York", "parent_id": "123456", "parent_name": "New York"}], "custom_fields": [{"id": "2389328923893298", "name": "employee_level", "ref_name": "Marketing", "description": "Employee Level", "value": null}], "row_version": "1-12345", "updated_by": "12345", "created_by": "12345", "updated_at": "2020-09-30T07:43:32.000Z", "created_at": "2020-09-30T07:43:32.000Z", "pass_through": [{"service_id": "<id>", "extend_paths": [{"path": "$.nested.property", "value": {"TaxClassificationRef": {"value": "EUC-99990201-V1-00020000"}}}]}]}], "meta": {"items_on_page": 50, "cursors": {"previous": "em9oby1jcm06OnBhZ2U6OjE=", "current": "em9oby1jcm06OnBhZ2U6OjI=", "next": "em9oby1jcm06OnBhZ2U6OjM="}, "total_count": 1, "warnings": [{"type": "downstream_request_failed", "status_code": 429, "operation": "getManager"}]}, "links": {"previous": "https://unify.apideck.com/crm/companies?cursor=em9oby1jcm06OnBhZ2U6OjE%3D", "current": "https://unify.apideck.com/crm/companies", "next": "https://unify.apideck.com/crm/companies?cursor=em9oby1jcm06OnBhZ2U6OjM"}}
+        "400":
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestValidationError", "message": "Invalid Params", "detail": "Missing property foobar", "ref": "https://developers.apideck.com/errors#requestvalidationerror", "downstream_errors": [{"message": "Account code '100' has been archived or deleted", "detail": "Each line item must reference a valid account", "code": "VALIDATION_ERROR"}]}
+        "401":
+          application/json: {"status_code": 401, "error": "Unauthorized", "type_name": "UnauthorizedError", "message": "Unauthorized Request", "detail": "Missing authentication", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+        "402":
+          application/json: {"status_code": 402, "error": "Payment Required", "type_name": "RequestLimitError", "message": "Request Limit Reached", "detail": "You have reached your limit of 2000", "ref": "https://developers.apideck.com/errors#requestlimiterror"}
+        "404":
+          application/json: {"status_code": 404, "error": "Not Found", "type_name": "EntityNotFoundError", "message": "Unknown Widget", "detail": "Could not find widget with id: '123'", "ref": "https://developers.apideck.com/errors#entitynotfounderror"}
+        "405":
+          application/json: {"status_code": 405, "error": "Method Not Allowed", "type_name": "ConnectorOperationUnsupportedError", "message": "Connector Operation Unsupported Error", "detail": {"context": "Myob does not currently support creditNotesDelete.", "error": "MYOB has no direct credit note deletion endpoint. Delete a credit note by deleting the underlying invoice via the invoices endpoint."}, "ref": "https://developers.apideck.com/errors#connectoroperationunsupportederror"}
+        "422":
+          application/json: {"status_code": 422, "error": "Unprocessable Entity", "type_name": "InvalidStateError", "message": "Invalid State", "detail": "Unprocessable request, please verify your request headers and body.", "ref": "https://developers.apideck.com/errors#invalidstateerror"}
+        default:
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+  accounting.timeEntriesAdd:
+    speakeasy-default-accounting-time-entries-add:
+      parameters:
+        query:
+          raw: false
+        header:
+          x-apideck-consumer-id: "test-consumer"
+          x-apideck-app-id: "dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX"
+          x-apideck-service-id: "salesforce"
+      requestBody:
+        application/json: {"employee": {"id": "12345", "display_id": "EH", "display_name": "Ester Henderson"}, "supplier": {"id": "12345", "display_name": "Windsurf Shop", "address": {"id": "123", "type": "primary", "string": "25 Spring Street, Blackburn, VIC 3130", "name": "HQ US", "line1": "Main street", "line2": "apt #", "line3": "Suite #", "line4": "delivery instructions", "line5": "Attention: Finance Dept", "street_number": "25", "city": "San Francisco", "state": "CA", "postal_code": "94104", "country": "US", "latitude": "40.759211", "longitude": "-73.984638", "county": "Santa Clara", "contact_name": "Elon Musk", "salutation": "Mr", "phone_number": "111-111-1111", "fax": "122-111-1111", "email": "elon@musk.com", "website": "https://elonmusk.com", "notes": "Address notes or delivery instructions.", "row_version": "1-12345"}}, "user_id": "740add2a-a703-4b8a-a670-1093919c2040", "transaction_date": "2021-05-01T12:00:00.000Z", "start_time": "2026-09-01T09:00:00.000Z", "end_time": "2026-09-01T13:30:00.000Z", "hours": 4.75, "customer": {"id": "12345", "display_name": "Windsurf Shop", "email": "boring@boring.com"}, "project_id": "12345", "task_id": "7be77337-feec-4458-bb1b-dbaa5a4aafce", "item": {"id": "12344", "code": "120-C", "name": "Model Y"}, "rebilling": {"rebillable": true, "rebill_status": "billed", "linked_transaction_id": "txn_abc123", "linked_transaction_line_id": "line_xyz789"}, "hourly_rate": 75, "cost_rate": 35, "description": "Roof tear-off and underlayment", "status": "approved", "department_id": "12345", "location_id": "12345", "company_id": "12345", "tracking_categories": [{"id": "123456", "code": "100", "name": "New York", "parent_id": "123456", "parent_name": "New York"}], "custom_fields": [{"id": "2389328923893298", "name": "employee_level", "ref_name": "Marketing", "description": "Employee Level", "value": "Uses Salesforce and Marketo"}], "row_version": "1-12345", "pass_through": [{"service_id": "<id>", "extend_paths": [{"path": "$.nested.property", "value": {"TaxClassificationRef": {"value": "EUC-99990201-V1-00020000"}}}]}]}
+      responses:
+        "201":
+          application/json: {"status_code": 200, "status": "OK", "service": "quickbooks", "resource": "TimeEntries", "operation": "add", "data": {"id": "12345"}}
+        "400":
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestValidationError", "message": "Invalid Params", "detail": "Missing property foobar", "ref": "https://developers.apideck.com/errors#requestvalidationerror", "downstream_errors": [{"message": "Account code '100' has been archived or deleted", "detail": "Each line item must reference a valid account", "code": "VALIDATION_ERROR"}]}
+        "401":
+          application/json: {"status_code": 401, "error": "Unauthorized", "type_name": "UnauthorizedError", "message": "Unauthorized Request", "detail": "Missing authentication", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+        "402":
+          application/json: {"status_code": 402, "error": "Payment Required", "type_name": "RequestLimitError", "message": "Request Limit Reached", "detail": "You have reached your limit of 2000", "ref": "https://developers.apideck.com/errors#requestlimiterror"}
+        "404":
+          application/json: {"status_code": 404, "error": "Not Found", "type_name": "EntityNotFoundError", "message": "Unknown Widget", "detail": "Could not find widget with id: '123'", "ref": "https://developers.apideck.com/errors#entitynotfounderror"}
+        "405":
+          application/json: {"status_code": 405, "error": "Method Not Allowed", "type_name": "ConnectorOperationUnsupportedError", "message": "Connector Operation Unsupported Error", "detail": {"context": "Myob does not currently support creditNotesDelete.", "error": "MYOB has no direct credit note deletion endpoint. Delete a credit note by deleting the underlying invoice via the invoices endpoint."}, "ref": "https://developers.apideck.com/errors#connectoroperationunsupportederror"}
+        "422":
+          application/json: {"status_code": 422, "error": "Unprocessable Entity", "type_name": "InvalidStateError", "message": "Invalid State", "detail": "Unprocessable request, please verify your request headers and body.", "ref": "https://developers.apideck.com/errors#invalidstateerror"}
+        default:
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+  accounting.timeEntriesOne:
+    speakeasy-default-accounting-time-entries-one:
+      parameters:
+        path:
+          id: "<id>"
+        query:
+          raw: false
+          fields: "id,updated_at"
+        header:
+          x-apideck-consumer-id: "test-consumer"
+          x-apideck-app-id: "dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX"
+          x-apideck-service-id: "salesforce"
+      responses:
+        "200":
+          application/json: {"status_code": 200, "status": "OK", "service": "quickbooks", "resource": "TimeEntries", "operation": "one", "data": {"id": "12345", "downstream_id": "12345", "employee": {"id": "12345", "display_id": "EH", "display_name": "Ester Henderson"}, "supplier": {"id": "12345", "display_id": "SUPP00101", "display_name": "Windsurf Shop", "company_name": "The boring company", "address": {"id": "123", "type": "primary", "string": "25 Spring Street, Blackburn, VIC 3130", "name": "HQ US", "line1": "Main street", "line2": "apt #", "line3": "Suite #", "line4": "delivery instructions", "line5": "Attention: Finance Dept", "street_number": "25", "city": "San Francisco", "state": "CA", "postal_code": "94104", "country": "US", "latitude": "40.759211", "longitude": "-73.984638", "county": "Santa Clara", "contact_name": "Elon Musk", "salutation": "Mr", "phone_number": "111-111-1111", "fax": "122-111-1111", "email": "elon@musk.com", "website": "https://elonmusk.com", "notes": "Address notes or delivery instructions.", "row_version": "1-12345"}}, "user_id": "740add2a-a703-4b8a-a670-1093919c2040", "transaction_date": "2021-05-01T12:00:00.000Z", "start_time": "2026-09-01T09:00:00.000Z", "end_time": "2026-09-01T13:30:00.000Z", "hours": 4.75, "customer": {"id": "12345", "display_id": "CUST00101", "display_name": "Windsurf Shop", "company_name": "The boring company", "email": "boring@boring.com"}, "project_id": "12345", "task_id": "7be77337-feec-4458-bb1b-dbaa5a4aafce", "item": {"id": "12344", "code": "120-C", "name": "Model Y"}, "rebilling": {"rebillable": true, "rebill_status": "billed", "linked_transaction_id": "txn_abc123", "linked_transaction_line_id": "line_xyz789"}, "hourly_rate": 75, "cost_rate": 35, "description": "Roof tear-off and underlayment", "status": "approved", "department_id": "12345", "location_id": "12345", "company_id": "12345", "tracking_categories": [{"id": "123456", "code": "100", "name": "New York", "parent_id": "123456", "parent_name": "New York"}], "custom_fields": [{"id": "2389328923893298", "name": "employee_level", "ref_name": "Marketing", "description": "Employee Level", "value": "Uses Salesforce and Marketo"}], "row_version": "1-12345", "updated_by": "12345", "created_by": "12345", "updated_at": "2020-09-30T07:43:32.000Z", "created_at": "2020-09-30T07:43:32.000Z", "pass_through": [{"service_id": "<id>", "extend_paths": [{"path": "$.nested.property", "value": {"TaxClassificationRef": {"value": "EUC-99990201-V1-00020000"}}}]}]}, "meta": {"items_on_page": 50, "cursors": {"previous": "em9oby1jcm06OnBhZ2U6OjE=", "current": "em9oby1jcm06OnBhZ2U6OjI=", "next": "em9oby1jcm06OnBhZ2U6OjM="}, "total_count": 1, "warnings": [{"type": "downstream_request_failed", "status_code": 429, "operation": "getManager"}]}}
+        "400":
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestValidationError", "message": "Invalid Params", "detail": "Missing property foobar", "ref": "https://developers.apideck.com/errors#requestvalidationerror", "downstream_errors": [{"message": "Account code '100' has been archived or deleted", "detail": "Each line item must reference a valid account", "code": "VALIDATION_ERROR"}]}
+        "401":
+          application/json: {"status_code": 401, "error": "Unauthorized", "type_name": "UnauthorizedError", "message": "Unauthorized Request", "detail": "Missing authentication", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+        "402":
+          application/json: {"status_code": 402, "error": "Payment Required", "type_name": "RequestLimitError", "message": "Request Limit Reached", "detail": "You have reached your limit of 2000", "ref": "https://developers.apideck.com/errors#requestlimiterror"}
+        "404":
+          application/json: {"status_code": 404, "error": "Not Found", "type_name": "EntityNotFoundError", "message": "Unknown Widget", "detail": "Could not find widget with id: '123'", "ref": "https://developers.apideck.com/errors#entitynotfounderror"}
+        "405":
+          application/json: {"status_code": 405, "error": "Method Not Allowed", "type_name": "ConnectorOperationUnsupportedError", "message": "Connector Operation Unsupported Error", "detail": {"context": "Myob does not currently support creditNotesDelete.", "error": "MYOB has no direct credit note deletion endpoint. Delete a credit note by deleting the underlying invoice via the invoices endpoint."}, "ref": "https://developers.apideck.com/errors#connectoroperationunsupportederror"}
+        "422":
+          application/json: {"status_code": 422, "error": "Unprocessable Entity", "type_name": "InvalidStateError", "message": "Invalid State", "detail": "Unprocessable request, please verify your request headers and body.", "ref": "https://developers.apideck.com/errors#invalidstateerror"}
+        default:
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+  accounting.timeEntriesUpdate:
+    speakeasy-default-accounting-time-entries-update:
+      parameters:
+        path:
+          id: "<id>"
+        query:
+          raw: false
+        header:
+          x-apideck-consumer-id: "test-consumer"
+          x-apideck-app-id: "dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX"
+          x-apideck-service-id: "salesforce"
+      requestBody:
+        application/json: {"employee": null, "supplier": {"id": "12345", "display_name": "Windsurf Shop", "address": {"id": "123", "type": "primary", "string": "25 Spring Street, Blackburn, VIC 3130", "name": "HQ US", "line1": "Main street", "line2": "apt #", "line3": "Suite #", "line4": "delivery instructions", "line5": "Attention: Finance Dept", "street_number": "25", "city": "San Francisco", "state": "CA", "postal_code": "94104", "country": "US", "latitude": "40.759211", "longitude": "-73.984638", "county": "Santa Clara", "contact_name": "Elon Musk", "salutation": "Mr", "phone_number": "111-111-1111", "fax": "122-111-1111", "email": "elon@musk.com", "website": "https://elonmusk.com", "notes": "Address notes or delivery instructions.", "row_version": "1-12345"}}, "user_id": "740add2a-a703-4b8a-a670-1093919c2040", "transaction_date": "2021-05-01T12:00:00.000Z", "start_time": "2026-09-01T09:00:00.000Z", "end_time": "2026-09-01T13:30:00.000Z", "hours": 4.75, "customer": {"id": "12345", "display_name": "Windsurf Shop", "email": "boring@boring.com"}, "project_id": "12345", "task_id": "7be77337-feec-4458-bb1b-dbaa5a4aafce", "item": {"id": "12344", "code": "120-C", "name": "Model Y"}, "rebilling": {"rebillable": true, "rebill_status": "billed", "linked_transaction_id": "txn_abc123", "linked_transaction_line_id": "line_xyz789"}, "hourly_rate": 75, "cost_rate": 35, "description": "Roof tear-off and underlayment", "status": "approved", "department_id": "12345", "location_id": "12345", "company_id": "12345", "tracking_categories": [{"id": "123456", "code": "100", "name": "New York", "parent_id": "123456", "parent_name": "New York"}], "custom_fields": [{"id": "2389328923893298", "name": "employee_level", "ref_name": "Marketing", "description": "Employee Level", "value": "Uses Salesforce and Marketo"}], "row_version": "1-12345", "pass_through": [{"service_id": "<id>", "extend_paths": [{"path": "$.nested.property", "value": {"TaxClassificationRef": {"value": "EUC-99990201-V1-00020000"}}}]}]}
+      responses:
+        "200":
+          application/json: {"status_code": 200, "status": "OK", "service": "quickbooks", "resource": "TimeEntries", "operation": "update", "data": {"id": "12345"}}
+        "400":
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestValidationError", "message": "Invalid Params", "detail": "Missing property foobar", "ref": "https://developers.apideck.com/errors#requestvalidationerror", "downstream_errors": [{"message": "Account code '100' has been archived or deleted", "detail": "Each line item must reference a valid account", "code": "VALIDATION_ERROR"}]}
+        "401":
+          application/json: {"status_code": 401, "error": "Unauthorized", "type_name": "UnauthorizedError", "message": "Unauthorized Request", "detail": "Missing authentication", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+        "402":
+          application/json: {"status_code": 402, "error": "Payment Required", "type_name": "RequestLimitError", "message": "Request Limit Reached", "detail": "You have reached your limit of 2000", "ref": "https://developers.apideck.com/errors#requestlimiterror"}
+        "404":
+          application/json: {"status_code": 404, "error": "Not Found", "type_name": "EntityNotFoundError", "message": "Unknown Widget", "detail": "Could not find widget with id: '123'", "ref": "https://developers.apideck.com/errors#entitynotfounderror"}
+        "405":
+          application/json: {"status_code": 405, "error": "Method Not Allowed", "type_name": "ConnectorOperationUnsupportedError", "message": "Connector Operation Unsupported Error", "detail": {"context": "Myob does not currently support creditNotesDelete.", "error": "MYOB has no direct credit note deletion endpoint. Delete a credit note by deleting the underlying invoice via the invoices endpoint."}, "ref": "https://developers.apideck.com/errors#connectoroperationunsupportederror"}
+        "422":
+          application/json: {"status_code": 422, "error": "Unprocessable Entity", "type_name": "InvalidStateError", "message": "Invalid State", "detail": "Unprocessable request, please verify your request headers and body.", "ref": "https://developers.apideck.com/errors#invalidstateerror"}
+        default:
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+  accounting.timeEntriesDelete:
+    speakeasy-default-accounting-time-entries-delete:
+      parameters:
+        path:
+          id: "<id>"
+        query:
+          raw: false
+        header:
+          x-apideck-consumer-id: "test-consumer"
+          x-apideck-app-id: "dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX"
+          x-apideck-service-id: "salesforce"
+      responses:
+        "200":
+          application/json: {"status_code": 200, "status": "OK", "service": "quickbooks", "resource": "TimeEntries", "operation": "delete", "data": {"id": "12345"}}
+        "400":
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestValidationError", "message": "Invalid Params", "detail": "Missing property foobar", "ref": "https://developers.apideck.com/errors#requestvalidationerror", "downstream_errors": [{"message": "Account code '100' has been archived or deleted", "detail": "Each line item must reference a valid account", "code": "VALIDATION_ERROR"}]}
+        "401":
+          application/json: {"status_code": 401, "error": "Unauthorized", "type_name": "UnauthorizedError", "message": "Unauthorized Request", "detail": "Missing authentication", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+        "402":
+          application/json: {"status_code": 402, "error": "Payment Required", "type_name": "RequestLimitError", "message": "Request Limit Reached", "detail": "You have reached your limit of 2000", "ref": "https://developers.apideck.com/errors#requestlimiterror"}
+        "404":
+          application/json: {"status_code": 404, "error": "Not Found", "type_name": "EntityNotFoundError", "message": "Unknown Widget", "detail": "Could not find widget with id: '123'", "ref": "https://developers.apideck.com/errors#entitynotfounderror"}
+        "405":
+          application/json: {"status_code": 405, "error": "Method Not Allowed", "type_name": "ConnectorOperationUnsupportedError", "message": "Connector Operation Unsupported Error", "detail": {"context": "Myob does not currently support creditNotesDelete.", "error": "MYOB has no direct credit note deletion endpoint. Delete a credit note by deleting the underlying invoice via the invoices endpoint."}, "ref": "https://developers.apideck.com/errors#connectoroperationunsupportederror"}
+        "422":
+          application/json: {"status_code": 422, "error": "Unprocessable Entity", "type_name": "InvalidStateError", "message": "Invalid State", "detail": "Unprocessable request, please verify your request headers and body.", "ref": "https://developers.apideck.com/errors#invalidstateerror"}
+        default:
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Php SDK Changes:\n* `apideck->connector->connectors->list()`:  `response.data[]->settings[]->type` **Changed** (Breaking ⚠️)\n* `apideck->connector->connectors->get()`:  `response.data->settings[]->type` **Changed** (Breaking ⚠️)\n* `apideck->webhook->webhooks->list()`:  `response.data[]->events[]` **Changed** (Breaking ⚠️)\n* `apideck->webhook->webhooks->create()`: \n  *  `request.createWebhookRequest->events[]` **Changed**\n  *  `response.data->events[]` **Changed** (Breaking ⚠️)\n* `apideck->webhook->webhooks->get()`:  `response.data->events[]` **Changed** (Breaking ⚠️)\n* `apideck->webhook->webhooks->update()`: \n  *  `request.updateWebhookRequest->events[]` **Changed**\n  *  `response.data->events[]` **Changed** (Breaking ⚠️)\n* `apideck->webhook->webhooks->delete()`:  `response.data->events[]` **Changed** (Breaking ⚠️)\n* `apideck->accounting->ledgerAccounts->list()`: \n  *  `request->filter` **Changed**\n"
+releaseNotes: |
+  ## Php SDK Changes:
+  * `apideck->accounting->timeEntries->list()`: **Added**
+  * `apideck->accounting->timeEntries->create()`: **Added**
+  * `apideck->accounting->timeEntries->get()`: **Added**
+  * `apideck->accounting->timeEntries->update()`: **Added**
+  * `apideck->accounting->timeEntries->delete()`: **Added**
+  * `apideck->accounting->companies->list()`:  `response.data[]` **Changed**
+  * `apideck->accounting->balanceSheet->get()`:  `response.data->reports` **Changed**
+  * `apideck->accounting->profitAndLoss->get()`:  `response.data` **Changed**
+  * `apideck->accounting->generalLedgerTransactions->list()`:  `response.data[]` **Changed**
+  * `apideck->accounting->generalLedgerTransactions->get()`:  `response.data` **Changed**
+  * `apideck->accounting->trialBalance->get()`:  `response.data` **Changed**
+  * `apideck->crm->lists->list()`:  `response.data[]->name` **Changed**
+  * `apideck->crm->lists->get()`:  `response.data->name` **Changed**
+  * `apideck->ecommerce->orders->list()`:  `response.data[]` **Changed**
+  * `apideck->ecommerce->orders->get()`:  `response.data` **Changed**
+  * `apideck->filestorage->files->list()`:  `response.data[]->name` **Changed**
+  * `apideck->filestorage->files->search()`:  `response.data[]->name` **Changed**
+  * `apideck->filestorage->files->get()`:  `response.data->name` **Changed**
+  * `apideck->filestorage->folders->get()`:  `response.data` **Changed**
+  * `apideck->filestorage->uploadSessions->finish()`:  `response.data->name` **Changed**
+  * `apideck->hris->payrolls->list()`:  `response.data[]` **Changed**
+  * `apideck->hris->payrolls->get()`:  `response.data` **Changed**
+  * `apideck->hris->employeePayrolls->list()`:  `response.data[]` **Changed**
+  * `apideck->hris->employeePayrolls->get()`:  `response.data` **Changed**
+  * `apideck->hris->employeeSchedules->list()`:  `response.data->schedules[]` **Changed**
 generatedFiles:
   - .gitattributes
   - USAGE.md

@@ -99,6 +99,8 @@ class Accounting
 
     public ExpenseReports $expenseReports;
 
+    public TimeEntries $timeEntries;
+
     /**
      * @param  SDKConfiguration  $sdkConfig
      */
@@ -148,6 +150,7 @@ class Accounting
         $this->expenseCategories = new ExpenseCategories($this->sdkConfiguration);
         $this->paymentMethods = new PaymentMethods($this->sdkConfiguration);
         $this->expenseReports = new ExpenseReports($this->sdkConfiguration);
+        $this->timeEntries = new TimeEntries($this->sdkConfiguration);
     }
     /**
      * @param  string  $baseUrl

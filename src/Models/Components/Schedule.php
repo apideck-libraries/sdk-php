@@ -22,35 +22,38 @@ class Schedule
     /**
      * The start date, inclusive, of the schedule period.
      *
-     * @var string $startDate
+     * @var ?string $startDate
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('start_date')]
-    public string $startDate;
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $startDate = null;
 
     /**
      * The end date, inclusive, of the schedule period.
      *
-     * @var string $endDate
+     * @var ?string $endDate
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('end_date')]
-    public string $endDate;
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $endDate = null;
 
     /**
      *
-     * @var \Apideck\Unify\Models\Components\WorkPattern $workPattern
+     * @var ?\Apideck\Unify\Models\Components\WorkPattern $workPattern
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('work_pattern')]
-    #[\Speakeasy\Serializer\Annotation\Type('\Apideck\Unify\Models\Components\WorkPattern')]
-    public WorkPattern $workPattern;
+    #[\Speakeasy\Serializer\Annotation\Type('\Apideck\Unify\Models\Components\WorkPattern|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?WorkPattern $workPattern = null;
 
     /**
      * @param  string  $id
-     * @param  string  $startDate
-     * @param  string  $endDate
-     * @param  \Apideck\Unify\Models\Components\WorkPattern  $workPattern
+     * @param  ?string  $startDate
+     * @param  ?string  $endDate
+     * @param  ?\Apideck\Unify\Models\Components\WorkPattern  $workPattern
      * @phpstan-pure
      */
-    public function __construct(string $id, string $startDate, string $endDate, WorkPattern $workPattern)
+    public function __construct(string $id, ?string $startDate = null, ?string $endDate = null, ?WorkPattern $workPattern = null)
     {
         $this->id = $id;
         $this->startDate = $startDate;

@@ -15,19 +15,21 @@ class TrialBalance
     /**
      * The date the balances are reported as of. Connectors that only report per period round the requested date up to the end of its period; this field returns the date actually used.
      *
-     * @var string $endDate
+     * @var ?string $endDate
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('end_date')]
-    public string $endDate;
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $endDate = null;
 
     /**
      * One line per ledger account with a non-zero balance, plus any line the connector adds to make the report complete (see `line_type`).
      *
-     * @var array<\Apideck\Unify\Models\Components\Accounts> $accounts
+     * @var ?array<\Apideck\Unify\Models\Components\Accounts> $accounts
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('accounts')]
-    #[\Speakeasy\Serializer\Annotation\Type('array<\Apideck\Unify\Models\Components\Accounts>')]
-    public array $accounts;
+    #[\Speakeasy\Serializer\Annotation\Type('array<\Apideck\Unify\Models\Components\Accounts>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $accounts = null;
 
     /**
      * The name of the report as returned by the connector.
@@ -86,8 +88,8 @@ class TrialBalance
     public ?array $customMappings = null;
 
     /**
-     * @param  string  $endDate
-     * @param  array<\Apideck\Unify\Models\Components\Accounts>  $accounts
+     * @param  ?string  $endDate
+     * @param  ?array<\Apideck\Unify\Models\Components\Accounts>  $accounts
      * @param  ?string  $reportName
      * @param  ?string  $startDate
      * @param  ?\Apideck\Unify\Models\Components\Currency  $currency
@@ -96,7 +98,7 @@ class TrialBalance
      * @param  ?array<string, mixed>  $customMappings
      * @phpstan-pure
      */
-    public function __construct(string $endDate, array $accounts, ?string $reportName = null, ?string $startDate = null, ?Currency $currency = null, ?float $totalDebit = null, ?float $totalCredit = null, ?array $customMappings = null)
+    public function __construct(?string $endDate = null, ?array $accounts = null, ?string $reportName = null, ?string $startDate = null, ?Currency $currency = null, ?float $totalDebit = null, ?float $totalCredit = null, ?array $customMappings = null)
     {
         $this->endDate = $endDate;
         $this->accounts = $accounts;

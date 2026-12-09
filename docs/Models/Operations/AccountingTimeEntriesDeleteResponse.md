@@ -1,0 +1,11 @@
+# AccountingTimeEntriesDeleteResponse
+
+
+## Fields
+
+| Field                                                                                     | Type                                                                                      | Required                                                                                  | Description                                                                               |
+| ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| `httpMeta`                                                                                | [Components\HTTPMetadata](../../Models/Components/HTTPMetadata.md)                        | :heavy_check_mark:                                                                        | N/A                                                                                       |
+| `deleteTimeEntryResponse`                                                                 | [?Components\DeleteTimeEntryResponse](../../Models/Components/DeleteTimeEntryResponse.md) | :heavy_minus_sign:                                                                        | Time Entries                                                                              |
+| `unexpectedErrorResponse`                                                                 | [?Components\UnexpectedErrorResponse](../../Models/Components/UnexpectedErrorResponse.md) | :heavy_minus_sign:                                                                        | Unexpected error                                                                          |
+| `headers`                                                                                 | array<string, array<*string*>>                                                            | :heavy_check_mark:                                                                        | N/A                                                                                       |
