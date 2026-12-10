@@ -48,22 +48,22 @@ class CustomField1
 
     /**
      *
-     * @var string|float|bool|array<string, mixed>|array<string|float|bool|array<string, mixed>|null>|null $value
+     * @var string|float|bool|array<string, mixed>|array<string|float|bool|array<string, mixed>|null>|\stdClass|null $value
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('value')]
     #[\Speakeasy\Serializer\Annotation\Type('string|float|bool|array<string, mixed>|array<string|float|bool|array<string, mixed>|null>|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public string|float|bool|array|null $value = null;
+    public string|float|bool|array|\stdClass|null $value = null;
 
     /**
      * @param  ?string  $id
      * @param  ?string  $name
      * @param  ?string  $refName
      * @param  ?string  $description
-     * @param  string|float|bool|array<string, mixed>|array<string|float|bool|array<string, mixed>|null>|null  $value
+     * @param  string|float|bool|array<string, mixed>|array<string|float|bool|array<string, mixed>|null>|\stdClass|null  $value
      * @phpstan-pure
      */
-    public function __construct(?string $id = null, ?string $name = null, ?string $refName = null, ?string $description = null, string|float|bool|array|null $value = null)
+    public function __construct(?string $id = null, ?string $name = null, ?string $refName = null, ?string $description = null, string|float|bool|array|\stdClass|null $value = null)
     {
         $this->id = $id;
         $this->name = $name;

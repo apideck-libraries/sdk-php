@@ -15,6 +15,8 @@ class Webhook
     private SDKConfiguration $sdkConfiguration;
     public Webhooks $webhooks;
 
+    public WebhookConsumers $webhookConsumers;
+
     public EventLogs $eventLogs;
 
     /**
@@ -24,6 +26,7 @@ class Webhook
     {
         $this->sdkConfiguration = $sdkConfig;
         $this->webhooks = new Webhooks($this->sdkConfiguration);
+        $this->webhookConsumers = new WebhookConsumers($this->sdkConfiguration);
         $this->eventLogs = new EventLogs($this->sdkConfiguration);
     }
     /**

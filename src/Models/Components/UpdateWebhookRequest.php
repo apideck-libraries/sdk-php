@@ -41,6 +41,16 @@ class UpdateWebhookRequest
     public ?array $events = null;
 
     /**
+     * Which consumers the webhook receives events for. `all`: every consumer. `included`: only the consumers linked to the webhook (see `/webhook/webhooks/{id}/consumers`); with no linked consumers, the webhook receives no events. `excluded`: every consumer except the linked ones; with no linked consumers, the webhook receives the events of every consumer. `included` and `excluded` are available on Enterprise plans.
+     *
+     * @var ?\Apideck\Unify\Models\Components\ConsumerScope $consumerScope
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('consumer_scope')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Apideck\Unify\Models\Components\ConsumerScope|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ConsumerScope $consumerScope = null;
+
+    /**
      * A description of the object.
      *
      * @var ?string $description
@@ -53,14 +63,16 @@ class UpdateWebhookRequest
      * @param  ?\Apideck\Unify\Models\Components\Status  $status
      * @param  ?string  $deliveryUrl
      * @param  ?array<\Apideck\Unify\Models\Components\WebhookEventType>  $events
+     * @param  ?\Apideck\Unify\Models\Components\ConsumerScope  $consumerScope
      * @param  ?string  $description
      * @phpstan-pure
      */
-    public function __construct(?Status $status = null, ?string $deliveryUrl = null, ?array $events = null, ?string $description = null)
+    public function __construct(?Status $status = null, ?string $deliveryUrl = null, ?array $events = null, ?ConsumerScope $consumerScope = null, ?string $description = null)
     {
         $this->status = $status;
         $this->deliveryUrl = $deliveryUrl;
         $this->events = $events;
+        $this->consumerScope = $consumerScope;
         $this->description = $description;
     }
 }
