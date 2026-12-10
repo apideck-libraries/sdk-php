@@ -855,6 +855,13 @@ foreach ($responses as $response) {
 
 * [list](docs/sdks/eventlogs/README.md#list) - List event logs
 
+### [Webhook.WebhookConsumers](docs/sdks/webhookconsumers/README.md)
+
+* [list](docs/sdks/webhookconsumers/README.md#list) - List webhook consumers
+* [create](docs/sdks/webhookconsumers/README.md#create) - Add webhook consumers
+* [get](docs/sdks/webhookconsumers/README.md#get) - Get webhook consumer
+* [delete](docs/sdks/webhookconsumers/README.md#delete) - Remove webhook consumer
+
 ### [Webhook.Webhooks](docs/sdks/webhooks/README.md)
 
 * [list](docs/sdks/webhooks/README.md#list) - List webhook subscriptions
@@ -1135,9 +1142,18 @@ try {
 <!-- Start Server Selection [server] -->
 ## Server Selection
 
-### Override Server URL Per-Client
+### Select Server by Index
 
-The default server can be overridden globally using the `setServerUrl(string $serverUrl)` builder method when initializing the SDK client instance. For example:
+You can override the default server globally using the `setServerIndex(int $serverIdx)` builder method when initializing the SDK client instance. The selected server will then be used as the default on the operations that use it. This table lists the indexes associated with the available servers:
+
+| #   | Server                         | Description |
+| --- | ------------------------------ | ----------- |
+| 0   | `https://unify.apideck.com`    | EU          |
+| 1   | `https://unify-eu.apideck.com` | EU          |
+| 2   | `https://unify-us.apideck.com` | US          |
+
+#### Example
+
 ```php
 declare(strict_types=1);
 
@@ -1148,7 +1164,56 @@ use Apideck\Unify\Models\Components;
 use Apideck\Unify\Models\Operations;
 
 $sdk = Unify\Apideck::builder()
-    ->setServerURL('https://unify.apideck.com')
+    ->setServerIndex(0)
+    ->setConsumerId('test-consumer')
+    ->setAppId('dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX')
+    ->setSecurity(
+        '<YOUR_BEARER_TOKEN_HERE>'
+    )
+    ->build();
+
+$request = new Operations\AccountingTaxRatesAllRequest(
+    serviceId: 'salesforce',
+    companyId: '12345',
+    filter: new Components\TaxRatesFilter(
+        assets: true,
+        equity: true,
+        expenses: true,
+        liabilities: true,
+        revenue: true,
+    ),
+    passThrough: [
+        'search' => 'San Francisco',
+    ],
+    fields: 'id,updated_at',
+);
+
+$responses = $sdk->accounting->taxRates->list(
+    request: $request
+);
+
+
+foreach ($responses as $response) {
+    if ($response->httpMeta->response->getStatusCode() === 200) {
+        // handle response
+    }
+}
+```
+
+### Override Server URL Per-Client
+
+The default server can also be overridden globally using the `setServerUrl(string $serverUrl)` builder method when initializing the SDK client instance. For example:
+```php
+declare(strict_types=1);
+
+require 'vendor/autoload.php';
+
+use Apideck\Unify;
+use Apideck\Unify\Models\Components;
+use Apideck\Unify\Models\Operations;
+
+$sdk = Unify\Apideck::builder()
+    ->setServerURL('https://unify-us.apideck.com')
     ->setConsumerId('test-consumer')
     ->setAppId('dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX')
     ->setSecurity(

@@ -55,6 +55,23 @@ class Webhook
     public array $events;
 
     /**
+     * Which consumers the webhook receives events for. `all`: every consumer. `included`: only the consumers linked to the webhook (see `/webhook/webhooks/{id}/consumers`); with no linked consumers, the webhook receives no events. `excluded`: every consumer except the linked ones; with no linked consumers, the webhook receives the events of every consumer. `included` and `excluded` are available on Enterprise plans.
+     *
+     * @var \Apideck\Unify\Models\Components\ConsumerScope $consumerScope
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('consumer_scope')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Apideck\Unify\Models\Components\ConsumerScope')]
+    public ConsumerScope $consumerScope;
+
+    /**
+     * Number of consumers linked to the webhook. Always 0 when `consumer_scope` is `all`.
+     *
+     * @var int $consumerCount
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('consumer_count')]
+    public int $consumerCount;
+
+    /**
      *
      * @var ?string $id
      */
@@ -105,6 +122,8 @@ class Webhook
      * @param  string  $deliveryUrl
      * @param  string  $executeBaseUrl
      * @param  array<\Apideck\Unify\Models\Components\WebhookEventType>  $events
+     * @param  \Apideck\Unify\Models\Components\ConsumerScope  $consumerScope
+     * @param  int  $consumerCount
      * @param  ?string  $id
      * @param  ?\Apideck\Unify\Models\Components\DisabledReason  $disabledReason
      * @param  ?string  $description
@@ -112,13 +131,15 @@ class Webhook
      * @param  ?\DateTime  $createdAt
      * @phpstan-pure
      */
-    public function __construct(UnifiedApiId $unifiedApi, Status $status, string $deliveryUrl, string $executeBaseUrl, array $events, ?string $id = null, ?DisabledReason $disabledReason = null, ?string $description = null, ?\DateTime $updatedAt = null, ?\DateTime $createdAt = null)
+    public function __construct(UnifiedApiId $unifiedApi, Status $status, string $deliveryUrl, string $executeBaseUrl, array $events, ConsumerScope $consumerScope, int $consumerCount, ?string $id = null, ?DisabledReason $disabledReason = null, ?string $description = null, ?\DateTime $updatedAt = null, ?\DateTime $createdAt = null)
     {
         $this->unifiedApi = $unifiedApi;
         $this->status = $status;
         $this->deliveryUrl = $deliveryUrl;
         $this->executeBaseUrl = $executeBaseUrl;
         $this->events = $events;
+        $this->consumerScope = $consumerScope;
+        $this->consumerCount = $consumerCount;
         $this->id = $id;
         $this->disabledReason = $disabledReason;
         $this->description = $description;

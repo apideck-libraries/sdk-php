@@ -20,7 +20,12 @@ namespace Apideck\Unify;
 class Apideck
 {
     public const SERVERS = [
+        /** EU */
         'https://unify.apideck.com',
+        /** EU */
+        'https://unify-eu.apideck.com',
+        /** US */
+        'https://unify-us.apideck.com',
     ];
 
     public Accounting $accounting;

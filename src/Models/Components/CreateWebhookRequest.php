@@ -47,6 +47,26 @@ class CreateWebhookRequest
     public array $events;
 
     /**
+     * Consumers to link to the webhook. With `consumer_scope: included` (the default when this list is given on create, and the scope that linking sets on a webhook for all consumers), the webhook receives only the events of the linked consumers. With `consumer_scope: excluded`, it receives the events of every consumer except the linked ones. On create, not allowed with `consumer_scope: all`. Consumer ids match exactly. Adding the same consumer again has no effect. Available on Enterprise plans.
+     *
+     * @var ?array<string> $consumerIds
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('consumer_ids')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $consumerIds = null;
+
+    /**
+     * Which consumers the webhook receives events for. `all`: every consumer. `included`: only the consumers linked to the webhook (see `/webhook/webhooks/{id}/consumers`); with no linked consumers, the webhook receives no events. `excluded`: every consumer except the linked ones; with no linked consumers, the webhook receives the events of every consumer. `included` and `excluded` are available on Enterprise plans.
+     *
+     * @var ?\Apideck\Unify\Models\Components\ConsumerScope $consumerScope
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('consumer_scope')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Apideck\Unify\Models\Components\ConsumerScope|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?ConsumerScope $consumerScope = null;
+
+    /**
      * A description of the object.
      *
      * @var ?string $description
@@ -60,15 +80,19 @@ class CreateWebhookRequest
      * @param  \Apideck\Unify\Models\Components\Status  $status
      * @param  string  $deliveryUrl
      * @param  array<\Apideck\Unify\Models\Components\WebhookEventType>  $events
+     * @param  ?array<string>  $consumerIds
+     * @param  ?\Apideck\Unify\Models\Components\ConsumerScope  $consumerScope
      * @param  ?string  $description
      * @phpstan-pure
      */
-    public function __construct(UnifiedApiId $unifiedApi, Status $status, string $deliveryUrl, array $events, ?string $description = null)
+    public function __construct(UnifiedApiId $unifiedApi, Status $status, string $deliveryUrl, array $events, ?array $consumerIds = null, ?ConsumerScope $consumerScope = null, ?string $description = null)
     {
         $this->unifiedApi = $unifiedApi;
         $this->status = $status;
         $this->deliveryUrl = $deliveryUrl;
         $this->events = $events;
+        $this->consumerIds = $consumerIds;
+        $this->consumerScope = $consumerScope;
         $this->description = $description;
     }
 }
