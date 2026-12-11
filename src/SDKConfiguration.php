@@ -24,13 +24,13 @@ class SDKConfiguration
 
     public string $language = 'php';
 
-    public string $openapiDocVersion = '10.107.0';
+    public string $openapiDocVersion = '10.108.2';
 
-    public string $sdkVersion = '0.52.0';
+    public string $sdkVersion = '0.53.0';
 
     public string $genVersion = '2.970.2';
 
-    public string $userAgent = 'speakeasy-sdk/php 0.52.0 2.970.2 10.107.0 apideck-libraries/sdk-php';
+    public string $userAgent = 'speakeasy-sdk/php 0.53.0 2.970.2 10.108.2 apideck-libraries/sdk-php';
     /** @var array<string, array<string, array<string, mixed>>> */
     public ?array $globals = [
         'parameters' => [],

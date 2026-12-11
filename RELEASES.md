@@ -1359,3 +1359,13 @@ Based on:
 - [php v0.52.0] .
 ### Releases
 - [Composer v0.52.0] https://packagist.org/packages/apideck-libraries/sdk-php#v0.52.0 - .
+
+## 2026-12-11 13:28:18
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.2 (2.970.2) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [php v0.53.0] .
+### Releases
+- [Composer v0.53.0] https://packagist.org/packages/apideck-libraries/sdk-php#v0.53.0 - .

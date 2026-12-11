@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 0e1578f5-5df8-4086-96d6-369ac62fc49d
 management:
-  docChecksum: 8a11fd5965d73f3f67a196337f45d445
-  docVersion: 10.107.0
+  docChecksum: cef8bc2c5cb569b1440ac86e98cb4ac8
+  docVersion: 10.108.2
   speakeasyVersion: 1.814.2
   generationVersion: 2.970.2
-  releaseVersion: 0.52.0
-  configChecksum: f847437b0c2a5b945a42f66a7ad9d4f2
+  releaseVersion: 0.53.0
+  configChecksum: 2b61d582e294a73ff1faf2bef4366381
   repoURL: https://github.com/apideck-libraries/sdk-php.git
   installationURL: https://github.com/apideck-libraries/sdk-php.git
   published: true
 persistentEdits:
-  generation_id: 132d3565-2c53-49d9-8365-2c1337f5c6ac
-  pristine_commit_hash: ba86283487403d1b4ef57342112addc2009725dc
-  pristine_tree_hash: 61510ff03f507cfc8cd14f8963ee069aecddadcc
+  generation_id: 748edf28-bd0f-406b-922f-ee8c719de857
+  pristine_commit_hash: fc8d32e1dc8f1b0c6db8a62fe5de5f46c144b468
+  pristine_tree_hash: f819f75ec22c425247739bd6d645eac71cb38c04
 features:
   php:
     additionalProperties: 0.1.1
@@ -17137,8 +17137,8 @@ trackedFiles:
     pristine_git_object: 8ef8e3e4d3a0bbff2d3fb75ca918bc3565670217
   src/SDKConfiguration.php:
     id: 9d60ab0bec0b
-    last_write_checksum: sha1:a8ee17b9f5c259421c7d3ea35c58115880afb72e
-    pristine_git_object: 76e7f77c49b0be31423c134814f170ecefd29f2b
+    last_write_checksum: sha1:d25f2bf0d01523f8222647f68aac10c2834a5837
+    pristine_git_object: 5a64e1c41faf8406411b94227283e331670c759b
   src/SalesOrders.php:
     id: a67e3e60cdb7
     last_write_checksum: sha1:746d92ce4041a1411f678be9f777568a8c9724c8
@@ -36060,7 +36060,6 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Php SDK Changes:\n* `apideck->webhook->webhookConsumers->list()`: **Added**\n* `apideck->webhook->webhookConsumers->create()`: **Added**\n* `apideck->webhook->webhookConsumers->get()`: **Added**\n* `apideck->webhook->webhookConsumers->delete()`: **Added**\n* `apideck->webhook->webhooks->list()`:  `response.data[]` **Changed**\n* `apideck->webhook->webhooks->create()`: \n  *  `request.createWebhookRequest` **Changed**\n  *  `response.data` **Changed**\n* `apideck->webhook->webhooks->get()`:  `response.data` **Changed**\n* `apideck->webhook->webhooks->update()`: \n  *  `request.updateWebhookRequest->consumerScope` **Added**\n  *  `response.data` **Changed**\n  *  `error.status[409]` **Added**\n* `apideck->webhook->webhooks->delete()`:  `response.data` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - USAGE.md

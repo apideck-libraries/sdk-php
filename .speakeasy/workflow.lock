@@ -2,19 +2,19 @@ speakeasyVersion: 1.814.2
 sources:
     Apideck:
         sourceNamespace: apideck
-        sourceRevisionDigest: sha256:bf0ed5c2f0a3a46c4f3dff918c2a5fa2b832b9e02db823eea2aa746eddcb00c5
-        sourceBlobDigest: sha256:422703e65d7742cf8d47c9d9338202cc17932e9d560ae9cd0dd4f5a045337348
+        sourceRevisionDigest: sha256:5757c3176fbe8bb941153c03c68d8e57508c04d4bbddec60158b89277e54e488
+        sourceBlobDigest: sha256:54d8ebbcee0b8551f9e433e82c06e204b69005aa05942a0d90075fb5f1e80629
         tags:
             - latest
-            - 10.107.0
+            - 10.108.2
 targets:
     apideck:
         source: Apideck
         sourceNamespace: apideck
-        sourceRevisionDigest: sha256:bf0ed5c2f0a3a46c4f3dff918c2a5fa2b832b9e02db823eea2aa746eddcb00c5
-        sourceBlobDigest: sha256:422703e65d7742cf8d47c9d9338202cc17932e9d560ae9cd0dd4f5a045337348
+        sourceRevisionDigest: sha256:5757c3176fbe8bb941153c03c68d8e57508c04d4bbddec60158b89277e54e488
+        sourceBlobDigest: sha256:54d8ebbcee0b8551f9e433e82c06e204b69005aa05942a0d90075fb5f1e80629
         codeSamplesNamespace: apideck-php-code-samples
-        codeSamplesRevisionDigest: sha256:77421a6fac48d371ea31dc200dc27759bb3e5b9bb3254a117b8a9add887292f2
+        codeSamplesRevisionDigest: sha256:c64858e7c14e8fc48280039c47520b8f68ef40c215916e2b616a4d3af998ea5f
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
