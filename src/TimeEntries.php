@@ -58,13 +58,8 @@ class TimeEntries
      */
     public function create(Operations\AccountingTimeEntriesAddRequest $request, ?Options $options = null): Operations\AccountingTimeEntriesAddResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 500,
                 maxIntervalMs: 60000,
@@ -245,13 +240,8 @@ class TimeEntries
      */
     private function listIndividual(?Operations\AccountingTimeEntriesAllRequest $request = null, ?Options $options = null): Operations\AccountingTimeEntriesAllResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 500,
                 maxIntervalMs: 60000,
@@ -506,13 +496,8 @@ class TimeEntries
      */
     public function delete(Operations\AccountingTimeEntriesDeleteRequest $request, ?Options $options = null): Operations\AccountingTimeEntriesDeleteResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 500,
                 maxIntervalMs: 60000,
@@ -688,13 +673,8 @@ class TimeEntries
      */
     public function get(Operations\AccountingTimeEntriesOneRequest $request, ?Options $options = null): Operations\AccountingTimeEntriesOneResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 500,
                 maxIntervalMs: 60000,
@@ -870,13 +850,8 @@ class TimeEntries
      */
     public function update(Operations\AccountingTimeEntriesUpdateRequest $request, ?Options $options = null): Operations\AccountingTimeEntriesUpdateResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 500,
                 maxIntervalMs: 60000,
