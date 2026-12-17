@@ -76,6 +76,13 @@ class OpportunitiesFilter
     public ?string $primaryContactId = null;
 
     /**
+     *
+     * @var ?\DateTime $updatedSince
+     */
+    #[SpeakeasyMetadata('queryParam:name=updated_since,dateTimeFormat=Y-m-d\TH:i:s.up')]
+    public ?\DateTime $updatedSince = null;
+
+    /**
      * @param  ?string  $title
      * @param  ?string  $status
      * @param  ?string  $statusId
@@ -84,9 +91,10 @@ class OpportunitiesFilter
      * @param  ?string  $companyId
      * @param  ?string  $ownerId
      * @param  ?string  $primaryContactId
+     * @param  ?\DateTime  $updatedSince
      * @phpstan-pure
      */
-    public function __construct(?string $title = null, ?string $status = null, ?string $statusId = null, ?float $monetaryAmount = null, ?float $winProbability = null, ?string $companyId = null, ?string $ownerId = null, ?string $primaryContactId = null)
+    public function __construct(?string $title = null, ?string $status = null, ?string $statusId = null, ?float $monetaryAmount = null, ?float $winProbability = null, ?string $companyId = null, ?string $ownerId = null, ?string $primaryContactId = null, ?\DateTime $updatedSince = null)
     {
         $this->title = $title;
         $this->status = $status;
@@ -96,5 +104,6 @@ class OpportunitiesFilter
         $this->companyId = $companyId;
         $this->ownerId = $ownerId;
         $this->primaryContactId = $primaryContactId;
+        $this->updatedSince = $updatedSince;
     }
 }
