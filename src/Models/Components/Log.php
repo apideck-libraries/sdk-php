@@ -167,6 +167,15 @@ class Log
     public ?string $parentId;
 
     /**
+     * Number of calls this request was billed: 1 for the request itself, plus 1 for each additional billed call made on its behalf, such as workflow steps, lookups and pages fetched after the first. Set on Unify and Proxy parent requests only. Null on child requests, on other requests and on requests logged before this field was added.
+     *
+     * @var ?int $billedCount
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('billed_count')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?int $billedCount = null;
+
+    /**
      * If error occurred, this is brief explanation
      *
      * @var ?string $errorMessage
@@ -204,11 +213,12 @@ class Log
      * @param  string  $timestamp
      * @param  \Apideck\Unify\Models\Components\LogUnifiedApi  $unifiedApi
      * @param  ?string  $parentId
+     * @param  ?int  $billedCount
      * @param  ?string  $errorMessage
      * @param  ?string  $sourceIp
      * @phpstan-pure
      */
-    public function __construct(string $apiStyle, string $baseUrl, bool $childRequest, string $consumerId, float $duration, int $execution, bool $hasChildren, string $httpMethod, string $id, float $latency, Operation $operation, string $path, bool $sandbox, Service $service, int $statusCode, bool $success, string $timestamp, LogUnifiedApi $unifiedApi, ?string $parentId = null, ?string $errorMessage = null, ?string $sourceIp = null)
+    public function __construct(string $apiStyle, string $baseUrl, bool $childRequest, string $consumerId, float $duration, int $execution, bool $hasChildren, string $httpMethod, string $id, float $latency, Operation $operation, string $path, bool $sandbox, Service $service, int $statusCode, bool $success, string $timestamp, LogUnifiedApi $unifiedApi, ?string $parentId = null, ?int $billedCount = null, ?string $errorMessage = null, ?string $sourceIp = null)
     {
         $this->apiStyle = $apiStyle;
         $this->baseUrl = $baseUrl;
@@ -229,6 +239,7 @@ class Log
         $this->timestamp = $timestamp;
         $this->unifiedApi = $unifiedApi;
         $this->parentId = $parentId;
+        $this->billedCount = $billedCount;
         $this->errorMessage = $errorMessage;
         $this->sourceIp = $sourceIp;
     }
