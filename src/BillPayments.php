@@ -58,13 +58,8 @@ class BillPayments
      */
     public function create(Operations\AccountingBillPaymentsAddRequest $request, ?Options $options = null): Operations\AccountingBillPaymentsAddResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 500,
                 maxIntervalMs: 60000,
@@ -245,13 +240,8 @@ class BillPayments
      */
     private function listIndividual(?Operations\AccountingBillPaymentsAllRequest $request = null, ?Options $options = null): Operations\AccountingBillPaymentsAllResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 500,
                 maxIntervalMs: 60000,
@@ -498,7 +488,7 @@ class BillPayments
     /**
      * Create Bill Payments in batch
      *
-     * Create multiple bill payments in a single request. Each item is processed independently, so some may be created while others fail; the response returns `200` with one result per item, in the order the items were sent. The maximum number of items accepted per request depends on the connector.
+     * Create multiple bill payments in a single request. Each item is processed independently, so some may be created while others fail; the response returns `200` with one result per item, in the order the items were sent. The maximum number of items accepted per request depends on the connector. Each item is recorded separately from the others, and the accounting system can record one item as more than one payment. Use a [bill payment](https://developers.apideck.com/apis/accounting/reference#tag/Bill-Payments) for one payment to one supplier. When many bills are paid as one bank transaction and you read the reconciled state of that one transaction, use [Bill Payment Runs](https://developers.apideck.com/apis/accounting/reference#tag/Bill-Payment-Runs).
      *
      * @param  \Apideck\Unify\Models\Operations\AccountingBillPaymentsBatchAddRequest  $request
      * @return \Apideck\Unify\Models\Operations\AccountingBillPaymentsBatchAddResponse
@@ -506,13 +496,8 @@ class BillPayments
      */
     public function createBatch(Operations\AccountingBillPaymentsBatchAddRequest $request, ?Options $options = null): Operations\AccountingBillPaymentsBatchAddResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 500,
                 maxIntervalMs: 60000,
@@ -693,13 +678,8 @@ class BillPayments
      */
     public function delete(Operations\AccountingBillPaymentsDeleteRequest $request, ?Options $options = null): Operations\AccountingBillPaymentsDeleteResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 500,
                 maxIntervalMs: 60000,
@@ -875,13 +855,8 @@ class BillPayments
      */
     public function get(Operations\AccountingBillPaymentsOneRequest $request, ?Options $options = null): Operations\AccountingBillPaymentsOneResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 500,
                 maxIntervalMs: 60000,
@@ -1057,13 +1032,8 @@ class BillPayments
      */
     public function update(Operations\AccountingBillPaymentsUpdateRequest $request, ?Options $options = null): Operations\AccountingBillPaymentsUpdateResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 500,
                 maxIntervalMs: 60000,
