@@ -1,0 +1,11 @@
+# AccountingBillPaymentRunsOneResponse
+
+
+## Fields
+
+| Field                                                                                         | Type                                                                                          | Required                                                                                      | Description                                                                                   |
+| --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| `httpMeta`                                                                                    | [Components\HTTPMetadata](../../Models/Components/HTTPMetadata.md)                            | :heavy_check_mark:                                                                            | N/A                                                                                           |
+| `getBillPaymentRunResponse`                                                                   | [?Components\GetBillPaymentRunResponse](../../Models/Components/GetBillPaymentRunResponse.md) | :heavy_minus_sign:                                                                            | Bill Payment Runs                                                                             |
+| `unexpectedErrorResponse`                                                                     | [?Components\UnexpectedErrorResponse](../../Models/Components/UnexpectedErrorResponse.md)     | :heavy_minus_sign:                                                                            | Unexpected error                                                                              |
+| `headers`                                                                                     | array<string, array<*string*>>                                                                | :heavy_check_mark:                                                                            | N/A                                                                                           |

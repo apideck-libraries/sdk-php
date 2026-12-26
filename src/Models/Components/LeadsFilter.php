@@ -52,19 +52,28 @@ class LeadsFilter
     public ?string $phoneNumber = null;
 
     /**
+     *
+     * @var ?\DateTime $updatedSince
+     */
+    #[SpeakeasyMetadata('queryParam:name=updated_since,dateTimeFormat=Y-m-d\TH:i:s.up')]
+    public ?\DateTime $updatedSince = null;
+
+    /**
      * @param  ?string  $name
      * @param  ?string  $firstName
      * @param  ?string  $lastName
      * @param  ?string  $email
      * @param  ?string  $phoneNumber
+     * @param  ?\DateTime  $updatedSince
      * @phpstan-pure
      */
-    public function __construct(?string $name = null, ?string $firstName = null, ?string $lastName = null, ?string $email = null, ?string $phoneNumber = null)
+    public function __construct(?string $name = null, ?string $firstName = null, ?string $lastName = null, ?string $email = null, ?string $phoneNumber = null, ?\DateTime $updatedSince = null)
     {
         $this->name = $name;
         $this->firstName = $firstName;
         $this->lastName = $lastName;
         $this->email = $email;
         $this->phoneNumber = $phoneNumber;
+        $this->updatedSince = $updatedSince;
     }
 }

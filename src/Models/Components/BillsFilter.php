@@ -13,6 +13,14 @@ use Brick\DateTime\LocalDate;
 class BillsFilter
 {
     /**
+     * Comma-separated list of bill IDs to filter by (e.g. `12345,67890`). An ID that does not match a bill is left out of the response, without an error. Combines with the other filters: a bill must match all of them.
+     *
+     * @var ?string $ids
+     */
+    #[SpeakeasyMetadata('queryParam:name=ids')]
+    public ?string $ids = null;
+
+    /**
      * Return records with a row ID greater than or equal to the given value
      *
      * @var ?string $idSince
@@ -76,6 +84,7 @@ class BillsFilter
     public ?string $subsidiaryId = null;
 
     /**
+     * @param  ?string  $ids
      * @param  ?string  $idSince
      * @param  ?\DateTime  $updatedSince
      * @param  ?string  $billNumber
@@ -86,8 +95,9 @@ class BillsFilter
      * @param  ?string  $subsidiaryId
      * @phpstan-pure
      */
-    public function __construct(?string $idSince = null, ?\DateTime $updatedSince = null, ?string $billNumber = null, ?string $reference = null, ?LocalDate $billedSince = null, ?LocalDate $dueSince = null, ?BillsFilterStatus $status = null, ?string $subsidiaryId = null)
+    public function __construct(?string $ids = null, ?string $idSince = null, ?\DateTime $updatedSince = null, ?string $billNumber = null, ?string $reference = null, ?LocalDate $billedSince = null, ?LocalDate $dueSince = null, ?BillsFilterStatus $status = null, ?string $subsidiaryId = null)
     {
+        $this->ids = $ids;
         $this->idSince = $idSince;
         $this->updatedSince = $updatedSince;
         $this->billNumber = $billNumber;

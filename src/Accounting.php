@@ -73,6 +73,8 @@ class Accounting
 
     public BillPayments $billPayments;
 
+    public BillPaymentRuns $billPaymentRuns;
+
     public Expenses $expenses;
 
     public AgedCreditors $agedCreditors;
@@ -137,6 +139,7 @@ class Accounting
         $this->trialBalance = new TrialBalance($this->sdkConfiguration);
         $this->trackingCategories = new TrackingCategories($this->sdkConfiguration);
         $this->billPayments = new BillPayments($this->sdkConfiguration);
+        $this->billPaymentRuns = new BillPaymentRuns($this->sdkConfiguration);
         $this->expenses = new Expenses($this->sdkConfiguration);
         $this->agedCreditors = new AgedCreditors($this->sdkConfiguration);
         $this->agedDebtors = new AgedDebtors($this->sdkConfiguration);
