@@ -12,6 +12,14 @@ use Apideck\Unify\Utils\SpeakeasyMetadata;
 class OpportunitiesFilter
 {
     /**
+     * Comma-separated list of opportunity IDs to filter by (e.g. `12345,67890`).
+     *
+     * @var ?string $ids
+     */
+    #[SpeakeasyMetadata('queryParam:name=ids')]
+    public ?string $ids = null;
+
+    /**
      * Title of the opportunity to filter on
      *
      * @var ?string $title
@@ -76,6 +84,14 @@ class OpportunitiesFilter
     public ?string $primaryContactId = null;
 
     /**
+     *
+     * @var ?\DateTime $updatedSince
+     */
+    #[SpeakeasyMetadata('queryParam:name=updated_since,dateTimeFormat=Y-m-d\TH:i:s.up')]
+    public ?\DateTime $updatedSince = null;
+
+    /**
+     * @param  ?string  $ids
      * @param  ?string  $title
      * @param  ?string  $status
      * @param  ?string  $statusId
@@ -84,10 +100,12 @@ class OpportunitiesFilter
      * @param  ?string  $companyId
      * @param  ?string  $ownerId
      * @param  ?string  $primaryContactId
+     * @param  ?\DateTime  $updatedSince
      * @phpstan-pure
      */
-    public function __construct(?string $title = null, ?string $status = null, ?string $statusId = null, ?float $monetaryAmount = null, ?float $winProbability = null, ?string $companyId = null, ?string $ownerId = null, ?string $primaryContactId = null)
+    public function __construct(?string $ids = null, ?string $title = null, ?string $status = null, ?string $statusId = null, ?float $monetaryAmount = null, ?float $winProbability = null, ?string $companyId = null, ?string $ownerId = null, ?string $primaryContactId = null, ?\DateTime $updatedSince = null)
     {
+        $this->ids = $ids;
         $this->title = $title;
         $this->status = $status;
         $this->statusId = $statusId;
@@ -96,5 +114,6 @@ class OpportunitiesFilter
         $this->companyId = $companyId;
         $this->ownerId = $ownerId;
         $this->primaryContactId = $primaryContactId;
+        $this->updatedSince = $updatedSince;
     }
 }

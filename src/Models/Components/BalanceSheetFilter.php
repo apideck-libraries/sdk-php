@@ -53,6 +53,14 @@ class BalanceSheetFilter
     public ?string $locationId = null;
 
     /**
+     * The ID of the department to include in the resource.
+     *
+     * @var ?string $departmentId
+     */
+    #[SpeakeasyMetadata('queryParam:name=department_id')]
+    public ?string $departmentId = null;
+
+    /**
      * The accounting method used for the report: cash or accrual.
      *
      * @var ?\Apideck\Unify\Models\Components\BalanceSheetFilterAccountingMethod $accountingMethod
@@ -66,16 +74,18 @@ class BalanceSheetFilter
      * @param  ?int  $periodCount
      * @param  ?\Apideck\Unify\Models\Components\PeriodType  $periodType
      * @param  ?string  $locationId
+     * @param  ?string  $departmentId
      * @param  ?\Apideck\Unify\Models\Components\BalanceSheetFilterAccountingMethod  $accountingMethod
      * @phpstan-pure
      */
-    public function __construct(?string $startDate = null, ?string $endDate = null, ?int $periodCount = null, ?PeriodType $periodType = null, ?string $locationId = null, ?BalanceSheetFilterAccountingMethod $accountingMethod = null)
+    public function __construct(?string $startDate = null, ?string $endDate = null, ?int $periodCount = null, ?PeriodType $periodType = null, ?string $locationId = null, ?string $departmentId = null, ?BalanceSheetFilterAccountingMethod $accountingMethod = null)
     {
         $this->startDate = $startDate;
         $this->endDate = $endDate;
         $this->periodCount = $periodCount;
         $this->periodType = $periodType;
         $this->locationId = $locationId;
+        $this->departmentId = $departmentId;
         $this->accountingMethod = $accountingMethod;
     }
 }
