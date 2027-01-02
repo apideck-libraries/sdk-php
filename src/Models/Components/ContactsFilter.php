@@ -12,6 +12,14 @@ use Apideck\Unify\Utils\SpeakeasyMetadata;
 class ContactsFilter
 {
     /**
+     * Comma-separated list of contact IDs to filter by (e.g. `12345,67890`).
+     *
+     * @var ?string $ids
+     */
+    #[SpeakeasyMetadata('queryParam:name=ids')]
+    public ?string $ids = null;
+
+    /**
      * Name of the contact to filter on
      *
      * @var ?string $name
@@ -82,6 +90,7 @@ class ContactsFilter
     public ?\DateTime $createdSince = null;
 
     /**
+     * @param  ?string  $ids
      * @param  ?string  $name
      * @param  ?string  $firstName
      * @param  ?string  $lastName
@@ -93,8 +102,9 @@ class ContactsFilter
      * @param  ?\DateTime  $createdSince
      * @phpstan-pure
      */
-    public function __construct(?string $name = null, ?string $firstName = null, ?string $lastName = null, ?string $email = null, ?string $phoneNumber = null, ?string $companyId = null, ?string $ownerId = null, ?\DateTime $updatedSince = null, ?\DateTime $createdSince = null)
+    public function __construct(?string $ids = null, ?string $name = null, ?string $firstName = null, ?string $lastName = null, ?string $email = null, ?string $phoneNumber = null, ?string $companyId = null, ?string $ownerId = null, ?\DateTime $updatedSince = null, ?\DateTime $createdSince = null)
     {
+        $this->ids = $ids;
         $this->name = $name;
         $this->firstName = $firstName;
         $this->lastName = $lastName;

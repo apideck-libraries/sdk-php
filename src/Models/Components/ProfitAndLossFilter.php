@@ -44,6 +44,14 @@ class ProfitAndLossFilter
     public ?string $locationId = null;
 
     /**
+     * Filter by department id
+     *
+     * @var ?string $departmentId
+     */
+    #[SpeakeasyMetadata('queryParam:name=department_id')]
+    public ?string $departmentId = null;
+
+    /**
      * The accounting method used for the report: cash or accrual.
      *
      * @var ?\Apideck\Unify\Models\Components\ProfitAndLossFilterAccountingMethod $accountingMethod
@@ -56,15 +64,17 @@ class ProfitAndLossFilter
      * @param  ?string  $startDate
      * @param  ?string  $endDate
      * @param  ?string  $locationId
+     * @param  ?string  $departmentId
      * @param  ?\Apideck\Unify\Models\Components\ProfitAndLossFilterAccountingMethod  $accountingMethod
      * @phpstan-pure
      */
-    public function __construct(?string $customerId = null, ?string $startDate = null, ?string $endDate = null, ?string $locationId = null, ?ProfitAndLossFilterAccountingMethod $accountingMethod = null)
+    public function __construct(?string $customerId = null, ?string $startDate = null, ?string $endDate = null, ?string $locationId = null, ?string $departmentId = null, ?ProfitAndLossFilterAccountingMethod $accountingMethod = null)
     {
         $this->customerId = $customerId;
         $this->startDate = $startDate;
         $this->endDate = $endDate;
         $this->locationId = $locationId;
+        $this->departmentId = $departmentId;
         $this->accountingMethod = $accountingMethod;
     }
 }

@@ -12,6 +12,14 @@ use Apideck\Unify\Utils\SpeakeasyMetadata;
 class CompaniesFilter
 {
     /**
+     * Comma-separated list of company IDs to filter by (e.g. `12345,67890`).
+     *
+     * @var ?string $ids
+     */
+    #[SpeakeasyMetadata('queryParam:name=ids')]
+    public ?string $ids = null;
+
+    /**
      * Name of the company to filter on
      *
      * @var ?string $name
@@ -34,13 +42,15 @@ class CompaniesFilter
     public ?\DateTime $createdSince = null;
 
     /**
+     * @param  ?string  $ids
      * @param  ?string  $name
      * @param  ?\DateTime  $updatedSince
      * @param  ?\DateTime  $createdSince
      * @phpstan-pure
      */
-    public function __construct(?string $name = null, ?\DateTime $updatedSince = null, ?\DateTime $createdSince = null)
+    public function __construct(?string $ids = null, ?string $name = null, ?\DateTime $updatedSince = null, ?\DateTime $createdSince = null)
     {
+        $this->ids = $ids;
         $this->name = $name;
         $this->updatedSince = $updatedSince;
         $this->createdSince = $createdSince;

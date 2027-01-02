@@ -215,6 +215,13 @@ foreach ($responses as $response) {
 * [delete](docs/sdks/billcreditnotes/README.md#delete) - Delete Bill Credit Note
 * [createBatch](docs/sdks/billcreditnotes/README.md#createbatch) - Create Bill Credit Notes in batch
 
+### [Accounting.BillPaymentRuns](docs/sdks/billpaymentruns/README.md)
+
+* [list](docs/sdks/billpaymentruns/README.md#list) - List Bill Payment Runs
+* [create](docs/sdks/billpaymentruns/README.md#create) - Create Bill Payment Run
+* [get](docs/sdks/billpaymentruns/README.md#get) - Get Bill Payment Run
+* [delete](docs/sdks/billpaymentruns/README.md#delete) - Delete Bill Payment Run
+
 ### [Accounting.BillPayments](docs/sdks/billpayments/README.md)
 
 * [list](docs/sdks/billpayments/README.md#list) - List Bill Payments
